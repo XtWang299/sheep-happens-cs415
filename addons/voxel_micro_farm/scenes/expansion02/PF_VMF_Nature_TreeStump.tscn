@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/e03dbfe70bbadc040bd992cc6a15c77f_n8432269025924769124.res" id="1_juda6"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/1cc434990bb271341a02bc736752c886_2100000.tres" id="2_oafjk"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/e03dbfe70bbadc040bd992cc6a15c77f_1465618222530358702.res" id="3_82csy"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xs7r8"]
+size = Vector3(1.1399999, 1.0799999, 0.59999996)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p88sk"]
+size = Vector3(0.5, 0.39999998, 0.02000004)
+
+[node name="PF_VMF_Nature_TreeStump" type="Node3D" unique_id=689313262]
+
+[node name="SM_VMF_Nature_TreeStump" type="Node3D" parent="." unique_id=367064604]
+
+[node name="SM_VMF_Nature_TreeStump" type="Node3D" parent="SM_VMF_Nature_TreeStump" unique_id=648200912]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Nature_TreeStump_BarkAndRoots" type="Node3D" parent="SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump" unique_id=2021787718]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump_BarkAndRoots" unique_id=460324772]
+mesh = ExtResource("1_juda6")
+surface_material_override/0 = ExtResource("2_oafjk")
+
+[node name="@StaticBody3D@505" type="StaticBody3D" parent="SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump_BarkAndRoots" unique_id=2123830938]
+collision_mask = 0
+
+[node name="@CollisionShape3D@504" type="CollisionShape3D" parent="SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump_BarkAndRoots/@StaticBody3D@505" unique_id=452275014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.030000001, 0, 0.29999998)
+shape = SubResource("BoxShape3D_xs7r8")
+
+[node name="SM_VMF_Nature_TreeStump_CutSurface" type="Node3D" parent="SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump" unique_id=339659784]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump_CutSurface" unique_id=988754010]
+mesh = ExtResource("3_82csy")
+surface_material_override/0 = ExtResource("2_oafjk")
+
+[node name="@StaticBody3D@507" type="StaticBody3D" parent="SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump_CutSurface" unique_id=1698894213]
+collision_mask = 0
+
+[node name="@CollisionShape3D@506" type="CollisionShape3D" parent="SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump/SM_VMF_Nature_TreeStump_CutSurface/@StaticBody3D@507" unique_id=1169816427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6)
+shape = SubResource("BoxShape3D_p88sk")

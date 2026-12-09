@@ -1,0 +1,78 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/13273871d8705db4cbadf1b8b240ac7e_1108626045818157472.res" id="1_y8k6v"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/ac29e89b66ccea54e8c4eeaffe68bc36_2100000.tres" id="2_tibsv"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/13273871d8705db4cbadf1b8b240ac7e_8512657244041371992.res" id="3_y7683"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/13273871d8705db4cbadf1b8b240ac7e_n2054921092639977391.res" id="4_jdy8w"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/13273871d8705db4cbadf1b8b240ac7e_2584013084761248267.res" id="5_5fing"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x5ylc"]
+size = Vector3(0.71999997, 0.64, 0.84)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cjohs"]
+size = Vector3(0.48, 0.48, 0.23999995)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2au6e"]
+size = Vector3(0.288, 0.274, 0.089999974)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dfb7p"]
+size = Vector3(0.132, 0.188, 0.32399994)
+
+[node name="PF_VMF_Prop_Sack_Closed" type="Node3D" unique_id=1361688096]
+
+[node name="SM_VMF_Prop_Sack_Closed" type="Node3D" parent="." unique_id=1527540131]
+
+[node name="SM_VMF_Prop_Sack_Closed" type="Node3D" parent="SM_VMF_Prop_Sack_Closed" unique_id=225101044]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Prop_Sack_Closed_ClothBody" type="Node3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed" unique_id=116918212]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_ClothBody" unique_id=1457152780]
+mesh = ExtResource("1_y8k6v")
+surface_material_override/0 = ExtResource("2_tibsv")
+
+[node name="@StaticBody3D@515" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_ClothBody" unique_id=2086686003]
+collision_mask = 0
+
+[node name="@CollisionShape3D@514" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_ClothBody/@StaticBody3D@515" unique_id=1813358866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.42)
+shape = SubResource("BoxShape3D_x5ylc")
+
+[node name="SM_VMF_Prop_Sack_Closed_GatheredTop" type="Node3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed" unique_id=771857592]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_GatheredTop" unique_id=1150443025]
+mesh = ExtResource("3_y7683")
+surface_material_override/0 = ExtResource("2_tibsv")
+
+[node name="@StaticBody3D@517" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_GatheredTop" unique_id=849631716]
+collision_mask = 0
+
+[node name="@CollisionShape3D@516" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_GatheredTop/@StaticBody3D@517" unique_id=1694405589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.9599999)
+shape = SubResource("BoxShape3D_cjohs")
+
+[node name="SM_VMF_Prop_Sack_Closed_Tie" type="Node3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed" unique_id=1339990964]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_Tie" unique_id=972184025]
+mesh = ExtResource("4_jdy8w")
+surface_material_override/0 = ExtResource("2_tibsv")
+
+[node name="@StaticBody3D@519" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_Tie" unique_id=622392136]
+collision_mask = 0
+
+[node name="@CollisionShape3D@518" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_Tie/@StaticBody3D@519" unique_id=1032331847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.013, 0.79499996)
+shape = SubResource("BoxShape3D_2au6e")
+
+[node name="SM_VMF_Prop_Sack_Closed_TieEnds" type="Node3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed" unique_id=1149154484]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_TieEnds" unique_id=597213926]
+mesh = ExtResource("5_5fing")
+surface_material_override/0 = ExtResource("2_tibsv")
+
+[node name="@StaticBody3D@521" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_TieEnds" unique_id=94075300]
+collision_mask = 0
+
+[node name="@CollisionShape3D@520" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed/SM_VMF_Prop_Sack_Closed_TieEnds/@StaticBody3D@521" unique_id=136862256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.120000005, -0.20799999, 0.67999995)
+shape = SubResource("BoxShape3D_dfb7p")

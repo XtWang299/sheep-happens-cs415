@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/920914c8491380e429009474738e6b31_n4189410789315928954.res" id="1_n3uq7"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/6833e6e9dc5f3f74cb210676a108d78d_2100000.tres" id="2_1xnu5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7nyy4"]
+size = Vector3(0.76, 0.55999994, 0.64)
+
+[node name="PF_VMF_Nature_Bush" type="Node3D" unique_id=320670309]
+
+[node name="SM_VMF_Nature_Bush" type="Node3D" parent="." unique_id=118468541]
+
+[node name="SM_VMF_Nature_Bush" type="Node3D" parent="SM_VMF_Nature_Bush" unique_id=206696839]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Nature_Bush_Geo" type="Node3D" parent="SM_VMF_Nature_Bush/SM_VMF_Nature_Bush" unique_id=1275569534]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Nature_Bush/SM_VMF_Nature_Bush/SM_VMF_Nature_Bush_Geo" unique_id=1051701225]
+mesh = ExtResource("1_n3uq7")
+surface_material_override/0 = ExtResource("2_1xnu5")
+
+[node name="@StaticBody3D@691" type="StaticBody3D" parent="SM_VMF_Nature_Bush/SM_VMF_Nature_Bush/SM_VMF_Nature_Bush_Geo" unique_id=1917070803]
+collision_mask = 0
+
+[node name="@CollisionShape3D@690" type="CollisionShape3D" parent="SM_VMF_Nature_Bush/SM_VMF_Nature_Bush/SM_VMF_Nature_Bush_Geo/@StaticBody3D@691" unique_id=1195182218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.08, 0.32)
+shape = SubResource("BoxShape3D_7nyy4")

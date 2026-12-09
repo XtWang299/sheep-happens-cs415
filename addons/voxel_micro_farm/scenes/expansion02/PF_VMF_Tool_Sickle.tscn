@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/34926cc63ac1f7e4a9c67348e4b0686b_n1006443979039857659.res" id="1_m5lgo"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/84d7bf69e570b614189fd664f1d141ea_2100000.tres" id="2_pw567"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ut2hu"]
+size = Vector3(0.44, 0.08, 0.7)
+
+[node name="PF_VMF_Tool_Sickle" type="Node3D" unique_id=1295782053]
+
+[node name="SM_VMF_Tool_Sickle" type="Node3D" parent="." unique_id=1078317130]
+
+[node name="SM_VMF_Tool_Sickle" type="Node3D" parent="SM_VMF_Tool_Sickle" unique_id=1058157273]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Tool_Sickle_Geo" type="Node3D" parent="SM_VMF_Tool_Sickle/SM_VMF_Tool_Sickle" unique_id=1593546875]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Tool_Sickle/SM_VMF_Tool_Sickle/SM_VMF_Tool_Sickle_Geo" unique_id=409085497]
+mesh = ExtResource("1_m5lgo")
+surface_material_override/0 = ExtResource("2_pw567")
+
+[node name="@StaticBody3D@733" type="StaticBody3D" parent="SM_VMF_Tool_Sickle/SM_VMF_Tool_Sickle/SM_VMF_Tool_Sickle_Geo" unique_id=2093730539]
+collision_mask = 0
+
+[node name="@CollisionShape3D@732" type="CollisionShape3D" parent="SM_VMF_Tool_Sickle/SM_VMF_Tool_Sickle/SM_VMF_Tool_Sickle_Geo/@StaticBody3D@733" unique_id=135457082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020000003, 0, 0.22999999)
+shape = SubResource("BoxShape3D_ut2hu")
+
+[node name="Socket_Grip_002" type="Node3D" parent="SM_VMF_Tool_Sickle/SM_VMF_Tool_Sickle" unique_id=277330441]

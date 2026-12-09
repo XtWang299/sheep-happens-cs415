@@ -1,0 +1,55 @@
+1.2.0 — 2026-10-24
+- Added Expansion02 buildings, crops, storage, nature and farm facilities.
+- Added 98 native prefab scenes: 40 baseline wrappers, 47 expansion assets and
+  11 ground/path modules. This is not a count of entirely new models.
+- Included 51 reviewed GLB exports (47 expansion and four refined baseline models).
+- Added a seven-crop playable farm with six plots, interactive mechanisms,
+  revised ground layout and shared native meshes/materials.
+- Preserved legacy examples, resource identifiers, license and accepted audio.
+- No new inventory icons or audio are included in this expansion.
+- Tested with Godot 4.7.2 Compatibility; other versions remain unverified.
+
+1.1.0 — 2026-10-14
+- Added scarecrow, hay bale, wooden barrel and farm sign, with matching icons.
+- Added or improved the guided farming demo: till, plant, water, grow, harvest and ship.
+- Added prop and tool motion, progress feedback, reset and mute controls.
+- Added thirteen interaction sounds (twelve used by the playable demo), including revised farming and wood sounds.
+- Fixed crop-specific planting visuals and reset behaviour; refreshed the asset overview and documentation.
+- Includes 40 model assets and 40 inventory icons. Existing six sounds remain available.
+
+1.1.0-preview.2 — quality review (local, not published)
+- Added four matching expansion icons.
+- Plant gestures now show the selected crop.
+- Removed private production metadata from delivered model files.
+- Reviewed references, mesh validity and reset behaviour.
+- Godot: complete 40-asset overview, original untilled-soil mesh, seven collapsed GLB triangles removed.
+- Unity: scoped demo lookups and consistent prop reset on re-enable.
+
+1.1.0 preview — 2026-10-13
+Added four expansion props, reusable motion script and playable six-plot demo.
+Added full till/plant/water/grow/harvest/ship loop, tool gestures, particle feedback,
+step guide, inventory, coins, mute and reset. Integrated approved original audio.
+Original static examples and existing asset paths remain available.
+Local preview only; not yet a published store update.
+
+1.0.2 — 2026-10-11
+
+Removed the duplicate LICENSE and development .gitignore from the ZIP root.
+The full license remains in addons/voxel_micro_farm/LICENSE, unchanged.
+Models, scenes, scripts, icons, audio and demo settings are unchanged from 1.0.1.
+
+1.0.1 — 2026-10-10
+
+Fixed the full demo archive's renderer settings. It now preserves Compatibility,
+MSAA and display settings while omitting the development editor plugin section.
+Replaced runtime WAV filename scanning with six explicit audio resources.
+Fixed the overview's first hinge toggle, and scoped cached hinge groups to each
+example instance. Other Pivot nodes are not affected by the viewer.
+Cleaned internal export suffixes and removed internal concept revision metadata.
+Kept the 36 public asset scene paths, scale, pivots, geometry and license.
+Grouped the asset overview into four sections with camera-facing labels.
+Added slight orientation variation to selected farm crop placements.
+
+1.0.0 — 2026-10-10
+Initial Godot art asset release, with 36 reusable scenes, 36 icons, six sounds
+and two native demonstration scenes.

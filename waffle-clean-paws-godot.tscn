@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://waffle-meshy-clean-paws.glb" id="1_cat"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tabby"]
+resource_name = "Waffle Tabby"
+vertex_color_use_as_albedo = true
+roughness = 0.88
+
+[node name="Waffle" type="Node3D"]
+
+[node name="MeshyCat" parent="." instance=ExtResource("1_cat")]
+material_override = SubResource("StandardMaterial3D_tabby")

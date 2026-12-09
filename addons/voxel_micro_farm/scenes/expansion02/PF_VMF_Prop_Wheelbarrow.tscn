@@ -1,0 +1,239 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_5244487160438747796.res" id="1_r2py1"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/ac29e89b66ccea54e8c4eeaffe68bc36_2100000.tres" id="2_jtfjd"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_3941385328508730800.res" id="3_sy30a"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_3571783312419464112.res" id="4_7quib"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_n746210994063000122.res" id="5_6fe6c"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_2405660752037979919.res" id="6_52hp1"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_7502094077634134159.res" id="7_a08er"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_n6341194902658107021.res" id="8_7ro6j"]
+[ext_resource type="Script" path="res://addons/voxel_micro_farm/scripts/vmf_expansion02_motion.gd" id="9_5temy"]
+[ext_resource type="AudioStream" path="res://addons/voxel_micro_farm/audio/expansion01/SFX_VMF_GateOpen_Soft.wav" id="10_8x4fs"]
+[ext_resource type="AudioStream" path="res://addons/voxel_micro_farm/audio/expansion01/SFX_VMF_GateClose_Soft.wav" id="11_p3d8p"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_n5828106675604121726.res" id="12_gd8tb"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_n7176375999701379911.res" id="13_rj3ir"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_5531352338572973310.res" id="14_6dafc"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_169438449486288225.res" id="15_l2vug"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/0b5f4df03589d0943a58a0e34d290031_n4788898305267347390.res" id="16_s0dqm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_epftk"]
+size = Vector3(0.48, 0.07, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_crdj8"]
+size = Vector3(0.74, 1.24, 0.07499999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3xdeq"]
+size = Vector3(0.99059993, 1.3053, 0.4765)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ofii6"]
+size = Vector3(1.0475556, 1.21, 0.52)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pjq0e"]
+size = Vector3(1.0874661, 0.15714002, 0.119404376)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t34rc"]
+size = Vector3(1.0701678, 0.8100894, 0.1596576)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_egya8"]
+size = Vector3(0.936, 0.12599999, 0.13999999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sdolo"]
+size = Vector3(0.292, 0.12, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qbbd4"]
+size = Vector3(0.22, 0.48, 0.48)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0h0s1"]
+size = Vector3(1.0132307, 1.1259999, 0.31599998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8xib1"]
+size = Vector3(0.91999996, 1.1099999, 0.51)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_75uo5"]
+size = Vector3(0.42, 0.41982108, 0.1966314)
+
+[node name="PF_VMF_Prop_Wheelbarrow" type="Node3D" unique_id=1100790813]
+
+[node name="SM_VMF_Prop_Wheelbarrow" type="Node3D" parent="." unique_id=915459128]
+
+[node name="SM_VMF_Prop_Wheelbarrow" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow" unique_id=1498279866]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Prop_Wheelbarrow_Axle" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=979957752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.94, 0.24)
+
+[node name="SM_VMF_Prop_Wheelbarrow_Axle_Shaft" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Axle" unique_id=1581491278]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Axle/SM_VMF_Prop_Wheelbarrow_Axle_Shaft" unique_id=904432373]
+mesh = ExtResource("1_r2py1")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@571" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Axle/SM_VMF_Prop_Wheelbarrow_Axle_Shaft" unique_id=421118712]
+collision_mask = 0
+
+[node name="@CollisionShape3D@570" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Axle/SM_VMF_Prop_Wheelbarrow_Axle_Shaft/@StaticBody3D@571" unique_id=326050180]
+shape = SubResource("BoxShape3D_epftk")
+
+[node name="SM_VMF_Prop_Wheelbarrow_Bed" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=134143757]
+
+[node name="SM_VMF_Prop_Wheelbarrow_Bed_Floor" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Bed" unique_id=288765275]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Bed/SM_VMF_Prop_Wheelbarrow_Bed_Floor" unique_id=158138048]
+mesh = ExtResource("3_sy30a")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@573" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Bed/SM_VMF_Prop_Wheelbarrow_Bed_Floor" unique_id=1748285987]
+collision_mask = 0
+
+[node name="@CollisionShape3D@572" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Bed/SM_VMF_Prop_Wheelbarrow_Bed_Floor/@StaticBody3D@573" unique_id=81165036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.45749998)
+shape = SubResource("BoxShape3D_crdj8")
+
+[node name="SM_VMF_Prop_Wheelbarrow_Bed_Walls" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Bed" unique_id=39526873]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Bed/SM_VMF_Prop_Wheelbarrow_Bed_Walls" unique_id=281736193]
+mesh = ExtResource("4_7quib")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@575" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Bed/SM_VMF_Prop_Wheelbarrow_Bed_Walls" unique_id=307469347]
+collision_mask = 0
+
+[node name="@CollisionShape3D@574" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Bed/SM_VMF_Prop_Wheelbarrow_Bed_Walls/@StaticBody3D@575" unique_id=2108294986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.009530038, 0.72824997)
+shape = SubResource("BoxShape3D_3xdeq")
+
+[node name="SM_VMF_Prop_Wheelbarrow_BedBands" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=1037594639]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_BedBands" unique_id=2027797057]
+mesh = ExtResource("5_6fe6c")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@577" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_BedBands" unique_id=608522386]
+collision_mask = 0
+
+[node name="@CollisionShape3D@576" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_BedBands/@StaticBody3D@577" unique_id=1007038290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02000001, 0.71)
+shape = SubResource("BoxShape3D_ofii6")
+
+[node name="SM_VMF_Prop_Wheelbarrow_HandleCaps" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=2020296472]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_HandleCaps" unique_id=1207072802]
+mesh = ExtResource("6_52hp1")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@579" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_HandleCaps" unique_id=1624281348]
+collision_mask = 0
+
+[node name="@CollisionShape3D@578" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_HandleCaps/@StaticBody3D@579" unique_id=202275279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3499999, 0.97449994)
+shape = SubResource("BoxShape3D_pjq0e")
+
+[node name="SM_VMF_Prop_Wheelbarrow_Handles" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=1176866535]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Handles" unique_id=340687236]
+mesh = ExtResource("7_a08er")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@581" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Handles" unique_id=1940193257]
+collision_mask = 0
+
+[node name="@CollisionShape3D@580" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Handles/@StaticBody3D@581" unique_id=1773214788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.945)
+shape = SubResource("BoxShape3D_t34rc")
+
+[node name="SM_VMF_Prop_Wheelbarrow_LegCollars" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=938194549]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_LegCollars" unique_id=104862463]
+mesh = ExtResource("8_7ro6j")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@583" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_LegCollars" unique_id=1373816160]
+collision_mask = 0
+
+[node name="@CollisionShape3D@582" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_LegCollars/@StaticBody3D@583" unique_id=612668569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, 0.44)
+shape = SubResource("BoxShape3D_egya8")
+
+[node name="SM_VMF_Prop_Wheelbarrow_Pivot_Wheel" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=2144543770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.94, 0.24)
+script = ExtResource("9_5temy")
+tracks = Array[Dictionary]([{
+"angle": 330.0,
+"axis": Vector3(-1, 0, 0),
+"offset": Vector3(0, 0, 0),
+"path": ".",
+"scale": Vector3(1, 1, 1)
+}])
+duration = 1.1
+label = "Wheelbarrow wheel"
+sound_open = ExtResource("10_8x4fs")
+sound_close = ExtResource("11_p3d8p")
+
+[node name="SM_VMF_Prop_Wheelbarrow_Pivot_Wheel_Hub" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel" unique_id=472892508]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel_Hub" unique_id=1261957679]
+mesh = ExtResource("12_gd8tb")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@585" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel_Hub" unique_id=671261094]
+collision_layer = 2
+collision_mask = 0
+
+[node name="@CollisionShape3D@584" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel_Hub/@StaticBody3D@585" unique_id=359877684]
+shape = SubResource("BoxShape3D_sdolo")
+
+[node name="SM_VMF_Prop_Wheelbarrow_Pivot_Wheel_Wheel" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel" unique_id=1714850234]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel_Wheel" unique_id=278005243]
+mesh = ExtResource("13_rj3ir")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@587" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel_Wheel" unique_id=187123898]
+collision_layer = 2
+collision_mask = 0
+
+[node name="@CollisionShape3D@586" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel/SM_VMF_Prop_Wheelbarrow_Pivot_Wheel_Wheel/@StaticBody3D@587" unique_id=2105937389]
+shape = SubResource("BoxShape3D_qbbd4")
+
+[node name="SM_VMF_Prop_Wheelbarrow_Rivets" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=684810974]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Rivets" unique_id=1179498228]
+mesh = ExtResource("14_6dafc")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@589" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Rivets" unique_id=165521139]
+collision_mask = 0
+
+[node name="@CollisionShape3D@588" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_Rivets/@StaticBody3D@589" unique_id=237102220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02000001, 0.695)
+shape = SubResource("BoxShape3D_0h0s1")
+
+[node name="SM_VMF_Prop_Wheelbarrow_Socket_Contents" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=719119497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.48999998)
+
+[node name="SM_VMF_Prop_Wheelbarrow_SupportLegs" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=1066887180]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_SupportLegs" unique_id=234278278]
+mesh = ExtResource("15_l2vug")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@591" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_SupportLegs" unique_id=530757607]
+collision_mask = 0
+
+[node name="@CollisionShape3D@590" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_SupportLegs/@StaticBody3D@591" unique_id=1777377328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.025000006, 0.255)
+shape = SubResource("BoxShape3D_8xib1")
+
+[node name="SM_VMF_Prop_Wheelbarrow_WheelFork" type="Node3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow" unique_id=1746816668]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_WheelFork" unique_id=1459824932]
+mesh = ExtResource("16_s0dqm")
+surface_material_override/0 = ExtResource("2_jtfjd")
+
+[node name="@StaticBody3D@593" type="StaticBody3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_WheelFork" unique_id=2107825615]
+collision_mask = 0
+
+[node name="@CollisionShape3D@592" type="CollisionShape3D" parent="SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow/SM_VMF_Prop_Wheelbarrow_WheelFork/@StaticBody3D@593" unique_id=1996003613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.74, 0.31)
+shape = SubResource("BoxShape3D_75uo5")

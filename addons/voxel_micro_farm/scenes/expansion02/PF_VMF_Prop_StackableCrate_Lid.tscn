@@ -1,0 +1,96 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/voxel_micro_farm/scripts/vmf_expansion02_motion.gd" id="1_j4q50"]
+[ext_resource type="AudioStream" path="res://addons/voxel_micro_farm/audio/expansion01/SFX_VMF_GateOpen_Soft.wav" id="2_lj0dj"]
+[ext_resource type="AudioStream" path="res://addons/voxel_micro_farm/audio/expansion01/SFX_VMF_GateClose_Soft.wav" id="3_70sak"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/8cf9c37338d8a7041b3e7732171a873a_4922448140011857628.res" id="4_jixjc"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/ac29e89b66ccea54e8c4eeaffe68bc36_2100000.tres" id="5_8qjk1"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/8cf9c37338d8a7041b3e7732171a873a_2387000413724435001.res" id="6_ydb4m"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/8cf9c37338d8a7041b3e7732171a873a_n2568511934577808109.res" id="7_k1ibf"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/8cf9c37338d8a7041b3e7732171a873a_4955725546499663925.res" id="8_lcmlt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_onckb"]
+size = Vector3(0.62, 0.5, 0.009999998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5xwyg"]
+size = Vector3(0.6172, 0.62, 0.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c5nea"]
+size = Vector3(0.548, 0.468, 0.0030000024)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aqp1l"]
+size = Vector3(0.59999996, 0.52, 0.008999996)
+
+[node name="PF_VMF_Prop_StackableCrate_Lid" type="Node3D" unique_id=648410427]
+script = ExtResource("1_j4q50")
+tracks = Array[Dictionary]([{
+"angle": 0.0,
+"axis": Vector3(0, -1, 0),
+"offset": Vector3(0, 0.35, 0),
+"path": "SM_VMF_Prop_StackableCrate_Lid",
+"scale": Vector3(1, 1, 1)
+}])
+label = "Crate lid"
+sound_open = ExtResource("2_lj0dj")
+sound_close = ExtResource("3_70sak")
+
+[node name="SM_VMF_Prop_StackableCrate_Lid" type="Node3D" parent="." unique_id=736845160]
+
+[node name="SM_VMF_Prop_StackableCrate_Lid" type="Node3D" parent="SM_VMF_Prop_StackableCrate_Lid" unique_id=1062018408]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Prop_StackableCrate_Lid_Battens" type="Node3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid" unique_id=2124728228]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Battens" unique_id=686001821]
+mesh = ExtResource("4_jixjc")
+surface_material_override/0 = ExtResource("5_8qjk1")
+
+[node name="@StaticBody3D@557" type="StaticBody3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Battens" unique_id=4324548]
+collision_layer = 2
+collision_mask = 0
+
+[node name="@CollisionShape3D@556" type="CollisionShape3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Battens/@StaticBody3D@557" unique_id=2110607987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.044999998)
+shape = SubResource("BoxShape3D_onckb")
+
+[node name="SM_VMF_Prop_StackableCrate_Lid_Boards" type="Node3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid" unique_id=1302406600]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Boards" unique_id=163853651]
+mesh = ExtResource("6_ydb4m")
+surface_material_override/0 = ExtResource("5_8qjk1")
+
+[node name="@StaticBody3D@559" type="StaticBody3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Boards" unique_id=1702612379]
+collision_layer = 2
+collision_mask = 0
+
+[node name="@CollisionShape3D@558" type="CollisionShape3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Boards/@StaticBody3D@559" unique_id=120555354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.02)
+shape = SubResource("BoxShape3D_5xwyg")
+
+[node name="SM_VMF_Prop_StackableCrate_Lid_Rivets" type="Node3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid" unique_id=232685437]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Rivets" unique_id=857454970]
+mesh = ExtResource("7_k1ibf")
+surface_material_override/0 = ExtResource("5_8qjk1")
+
+[node name="@StaticBody3D@561" type="StaticBody3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Rivets" unique_id=2037935859]
+collision_layer = 2
+collision_mask = 0
+
+[node name="@CollisionShape3D@560" type="CollisionShape3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Rivets/@StaticBody3D@561" unique_id=1465166848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0585)
+shape = SubResource("BoxShape3D_c5nea")
+
+[node name="SM_VMF_Prop_StackableCrate_Lid_Straps" type="Node3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid" unique_id=541176751]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Straps" unique_id=128535486]
+mesh = ExtResource("8_lcmlt")
+surface_material_override/0 = ExtResource("5_8qjk1")
+
+[node name="@StaticBody3D@563" type="StaticBody3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Straps" unique_id=1482729841]
+collision_layer = 2
+collision_mask = 0
+
+[node name="@CollisionShape3D@562" type="CollisionShape3D" parent="SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid/SM_VMF_Prop_StackableCrate_Lid_Straps/@StaticBody3D@563" unique_id=312780140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0525)
+shape = SubResource("BoxShape3D_aqp1l")

@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/fe5e9670890b6fb4cb1af3cf1016a2e8_7498961786500128641.res" id="1_yycoo"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/84d7bf69e570b614189fd664f1d141ea_2100000.tres" id="2_fhbji"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wden3"]
+size = Vector3(0.16, 0.16, 0.74)
+
+[node name="PF_VMF_Fence_EndPost" type="Node3D" unique_id=1701831072]
+
+[node name="SM_VMF_Fence_EndPost" type="Node3D" parent="." unique_id=1870393498]
+
+[node name="SM_VMF_Fence_EndPost" type="Node3D" parent="SM_VMF_Fence_EndPost" unique_id=288350436]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Fence_EndPost_Frame" type="Node3D" parent="SM_VMF_Fence_EndPost/SM_VMF_Fence_EndPost" unique_id=1977270311]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Fence_EndPost/SM_VMF_Fence_EndPost/SM_VMF_Fence_EndPost_Frame" unique_id=298196217]
+mesh = ExtResource("1_yycoo")
+surface_material_override/0 = ExtResource("2_fhbji")
+
+[node name="@StaticBody3D@669" type="StaticBody3D" parent="SM_VMF_Fence_EndPost/SM_VMF_Fence_EndPost/SM_VMF_Fence_EndPost_Frame" unique_id=832193682]
+collision_mask = 0
+
+[node name="@CollisionShape3D@668" type="CollisionShape3D" parent="SM_VMF_Fence_EndPost/SM_VMF_Fence_EndPost/SM_VMF_Fence_EndPost_Frame/@StaticBody3D@669" unique_id=1361235495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.37)
+shape = SubResource("BoxShape3D_wden3")
+
+[node name="Socket_End_003" type="Node3D" parent="SM_VMF_Fence_EndPost/SM_VMF_Fence_EndPost" unique_id=2033110996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)

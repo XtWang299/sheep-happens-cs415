@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/88bd0d7688b6af242a5a02b904d679d0_138136244312321341.res" id="1_73dfl"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/84d7bf69e570b614189fd664f1d141ea_2100000.tres" id="2_peiqo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t0kp2"]
+size = Vector3(0.48, 0.39999998, 0.44)
+
+[node name="PF_VMF_Prop_Basket" type="Node3D" unique_id=1601961897]
+
+[node name="SM_VMF_Prop_Basket" type="Node3D" parent="." unique_id=1950366971]
+
+[node name="SM_VMF_Prop_Basket" type="Node3D" parent="SM_VMF_Prop_Basket" unique_id=1031999851]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Prop_Basket_Body" type="Node3D" parent="SM_VMF_Prop_Basket/SM_VMF_Prop_Basket" unique_id=227364579]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Basket/SM_VMF_Prop_Basket/SM_VMF_Prop_Basket_Body" unique_id=1726562563]
+mesh = ExtResource("1_73dfl")
+surface_material_override/0 = ExtResource("2_peiqo")
+
+[node name="@StaticBody3D@703" type="StaticBody3D" parent="SM_VMF_Prop_Basket/SM_VMF_Prop_Basket/SM_VMF_Prop_Basket_Body" unique_id=1683055094]
+collision_mask = 0
+
+[node name="@CollisionShape3D@702" type="CollisionShape3D" parent="SM_VMF_Prop_Basket/SM_VMF_Prop_Basket/SM_VMF_Prop_Basket_Body/@StaticBody3D@703" unique_id=1144380549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.22)
+shape = SubResource("BoxShape3D_t0kp2")

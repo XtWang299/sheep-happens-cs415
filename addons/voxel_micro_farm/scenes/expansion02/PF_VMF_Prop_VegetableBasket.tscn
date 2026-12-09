@@ -1,0 +1,64 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/52a91eb5395e2b64eb0d480c5a3f7a14_n7961345243594073291.res" id="1_gjxcn"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/ac29e89b66ccea54e8c4eeaffe68bc36_2100000.tres" id="2_lfb5u"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/52a91eb5395e2b64eb0d480c5a3f7a14_4715871527217139843.res" id="3_yywd2"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/52a91eb5395e2b64eb0d480c5a3f7a14_9142229685270706757.res" id="4_jjibx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_43vqd"]
+size = Vector3(0.94, 0.56, 0.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qwvti"]
+size = Vector3(0.79639995, 0.48, 0.059)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6tvo2"]
+size = Vector3(0.90999997, 0.53, 0.34)
+
+[node name="PF_VMF_Prop_VegetableBasket" type="Node3D" unique_id=1302006065]
+
+[node name="SM_VMF_Prop_VegetableBasket" type="Node3D" parent="." unique_id=1682105566]
+
+[node name="SM_VMF_Prop_VegetableBasket" type="Node3D" parent="SM_VMF_Prop_VegetableBasket" unique_id=1058101414]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Prop_VegetableBasket_CornerPosts" type="Node3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket" unique_id=1907613481]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket_CornerPosts" unique_id=1235840278]
+mesh = ExtResource("1_gjxcn")
+surface_material_override/0 = ExtResource("2_lfb5u")
+
+[node name="@StaticBody3D@565" type="StaticBody3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket_CornerPosts" unique_id=955286440]
+collision_mask = 0
+
+[node name="@CollisionShape3D@564" type="CollisionShape3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket_CornerPosts/@StaticBody3D@565" unique_id=820032883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.19)
+shape = SubResource("BoxShape3D_43vqd")
+
+[node name="SM_VMF_Prop_VegetableBasket_Floor" type="Node3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket" unique_id=1844816854]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket_Floor" unique_id=1036250833]
+mesh = ExtResource("3_yywd2")
+surface_material_override/0 = ExtResource("2_lfb5u")
+
+[node name="@StaticBody3D@567" type="StaticBody3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket_Floor" unique_id=623433103]
+collision_mask = 0
+
+[node name="@CollisionShape3D@566" type="CollisionShape3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket_Floor/@StaticBody3D@567" unique_id=171482379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0295)
+shape = SubResource("BoxShape3D_qwvti")
+
+[node name="SM_VMF_Prop_VegetableBasket_SlatsAndHandholds" type="Node3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket" unique_id=1631022349]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket_SlatsAndHandholds" unique_id=1270348076]
+mesh = ExtResource("4_jjibx")
+surface_material_override/0 = ExtResource("2_lfb5u")
+
+[node name="@StaticBody3D@569" type="StaticBody3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket_SlatsAndHandholds" unique_id=1612561645]
+collision_mask = 0
+
+[node name="@CollisionShape3D@568" type="CollisionShape3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket_SlatsAndHandholds/@StaticBody3D@569" unique_id=199255988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.2)
+shape = SubResource("BoxShape3D_6tvo2")
+
+[node name="SM_VMF_Prop_VegetableBasket_Socket_Contents" type="Node3D" parent="SM_VMF_Prop_VegetableBasket/SM_VMF_Prop_VegetableBasket" unique_id=1183037730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.049999997)

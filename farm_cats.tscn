@@ -1,0 +1,1053 @@
+[gd_scene format=4]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7r2un"]
+albedo_color = Color(0.64705884, 0.5137255, 0.3764706, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_0bmdn"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2ho4q"]
+cull_mode = 2
+albedo_color = Color(0.34509805, 0.25490198, 0.19607843, 1)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_omrjq"]
+_surfaces = [{
+"aabb": AABB(-0.56514084, 0.2748324, -0.5060458, 0.51569694, 0.53491235, 0.20956498),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("qYVKvaqbSz84jAG/RIFSvW9LTz/7De++AP06vrz4SD/3hvG+RIFSvW9LTz/7De++93ZEvvSTTT94r9G+AP06vrz4SD/3hvG+AP06vrz4SD/3hvG+93ZEvvSTTT94r9G+FIaevuHqPj/lT+G+93ZEvvSTTT94r9G+PBWnvjxIQz+4Abi+FIaevuHqPj/lT+G+FIaevuHqPj/lT+G+PBWnvjxIQz+4Abi+fzbWvtQFLj8MidO+PBWnvjxIQz+4Abi+1EPhvmNSMT9i+qS+fzbWvtQFLj8MidO+fzbWvtQFLj8MidO+1EPhvmNSMT9i+qS+HFb/vj+hFz+WzMi+1EPhvmNSMT9i+qS+1YYFv1qJGT/sPZq+HFb/vj+hFz+WzMi+HFb/vj+hFz+WzMi+1YYFv1qJGT/sPZq+cCALv1o0+z6DGsG+1YYFv1qJGT/sPZq+fHQQv7lk/D5WzJe+cCALv1o0+z6DGsG+cCALv1o0+z6DGsG+fHQQv7lk/D5WzJe+UZMMv74ZxD6n2Lu+fHQQv7lk/D5WzJe+Eq0QvxRmwz4oAZy+UZMMv74ZxD6n2Lu+UZMMv74ZxD6n2Lu+Eq0QvxRmwz4oAZy+wv4Dvzgrjj428be+Eq0QvxRmwz4oAZy+AHUGv9W2jD7A5qO+wv4Dvzgrjj428be+h1Ka8WsXd6ciVDrxmxagqFhQMewAG/inIlQ68ZsWoKjWTbvmTh95qFhQMewAG/inWFAx7AAb+KfWTbvmTh95qCRGc92SKR2o1k275k4feaisQgbYEjHBqCRGc92SKR2oJEZz3ZIpHaisQgbYEjHBqAU66M6mQE+orEIG2BIxwahoNUjJHUnkqAU66M6mQE+oBTrozqZAT6hoNUjJHUnkqM4qTb8hVtuqaDVIyR1J5KiNJAq5mVzhrM4qTb8hVtuqzipNvyFW26qNJAq5mVzhrB4WqKzbZIWyjSQKuZlc4az0DMykOGe9th4WqKzbZIWyHhaorNtkhbL0DMykOGe9tooIy17dZRbB9AzMpDhnvbZNEstWx2UAxooIy17dZRbBigjLXt1lFsFNEstWx2UAxtMa0k/tY8HJTRLLVsdlAMazGsNPzWOpydMa0k/tY8HJ")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_m5rcu"]
+_surfaces = [{
+"aabb": AABB(-0.5850938, 0.32312974, -0.20548876, 0.5267808, 0.53969777, 0.20956503),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("p9luvY5iXD+la1K+Me5vvUTiXD+4Viq+9YVLvqfPVj+vSC++Me5vvUTiXD+4Viq+AclLvijyVj9jM9+99YVLvqfPVj+vSC++9YVLvqfPVj+vSC++AclLvijyVj9jM9+9ybSnvkykSj+N2g6+AclLvijyVj9jM9+9ndmmvlQrSj/O+HC9ybSnvkykSj+N2g6+ybSnvkykSj+N2g6+ndmmvlQrSj/O+HC9LFzfvii5OD+1mea9ndmmvlQrSj/O+HC9t7rcvhnYNz9EfLG8LFzfvii5OD+1mea9LFzfvii5OD+1mea9t7rcvhnYNz9EfLG8OqgEvz1HIj/cp7u9t7rcvhnYNz9EfLG8fJACv290IT8Amza6OqgEvz1HIj/cp7u9OqgEvz1HIj/cp7u9fJACv290IT8Amza6rZcRv82/CD+O35y9fJACv290IT8Amza6x04Pv6lUCD9AkoU7rZcRv82/CD+O35y9rZcRv82/CD+O35y9x04Pv6lUCD9AkoU7tcgVv5Fi2z4h2Ie9x04Pv6lUCD9AkoU7aPMTv/9k2z5gooe7tcgVv5Fi2z4h2Ie9tcgVv5Fi2z4h2Ie9aPMTv/9k2z5gooe78QARv0NxpT64dHC9aPMTv/9k2z5gooe72u4Pv7LYpT4EQqC88QARv0NxpT64dHC9Dmlm7h4SuLXSagfuaBKzts1lM+i5GjK00moH7mgSs7YuYtPhryQQss1lM+i5GjK0zWUz6LkaMrQuYtPhryQQsl1YxdZANIquLmLT4a8kELLiUyfQhj0mrV1YxdZANIquXVjF1kA0iq7iUyfQhj0mrbhKAMaQTD6r4lMn0IY9Jq0uRti/jlWnqrhKAMaQTD6ruEoAxpBMPqsuRti/jlWnqmA8EbXJZKmqLkbYv45Vp6oaN5Cuim1Oq2A8EbXJZKmqYDwRtclkqaoaN5Cuim1Oqw4rVKGafJSuGjeQroptTqvtIzGZ6oN8sg4rVKGafJSuDitUoZp8lK7tIzGZ6oN8sn8S7YUSjFy87SMxmeqDfLKcEs15TIxwwn8S7YUSjFy8fxLthRKMXLycEs15TIxwwgUcPW/eiB7InBLNeUyMcMK6G1Jvq4gYyAUcPW/eiB7I")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_622k8"]
+_surfaces = [{
+"aabb": AABB(-0.49854767, 0.38613775, 0.095068336, 0.4442435, 0.45419237, 0.20956507),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("m3VjveAfVz8ws8I9DG5evULNVD+Gbgk+rIYzvhIjUD+OfAQ+DG5evULNVD+Gbgk+vKcrvoPWSz+MK0Q+rIYzvhIjUD+OfAQ+rIYzvhIjUD+OfAQ+vKcrvoPWSz+MK0Q+//OPvsRIRD+y6iQ+vKcrvoPWSz+MK0Q+0RWGvgBgPj8Kh3c+//OPvsRIRD+y6iQ+//OPvsRIRD+y6iQ+0RWGvgBgPj8Kh3c+GK28vuqTND9ieEA+0RWGvgBgPj8Kh3c+8tSrvrRILj/byo4+GK28vuqTND9ieEA+GK28vuqTND9ieEA+8tSrvrRILj/byo4+jpfevjsRIj9Q8VU+8tSrvrRILj/byo4+sbHIvvbzHD9Rh5k+jpfevjsRIj9Q8VU+jpfevjsRIj9Q8VU+sbHIvvbzHD9Rh5k+X/j0vlWzDT92VWU+sbHIvvbzHD9Rh5k+53zevmzMCj/p+Js+X/j0vlWzDT92VWU+X/j0vlWzDT92VWU+53zevmzMCj/p+Js+pEH/vpSq8D4s2W8+53zevmzMCj/p+Js+1vfsvnUy7z4WxJc+pEH/vpSq8D4s2W8+pEH/vpSq8D4s2W8+1vfsvnUy7z4WxJc+Fen8vtmzxT4QqHc+1vfsvnUy7z4WxJc+YZjxvhC1xj5+3o8+Fen8vtmzxT4QqHc+VXGh24QqZbaFcdzZBi0DtjdtYtUuM8+zhXHc2QYtA7Y+aXzP3jtOsTdtYtUuM8+zN21i1S4zz7M+aXzP3jtOseJhl8dcSLitPml8z947TrFqXjbCcVGOq+Jhl8dcSLit4mGXx1xIuK1qXjbCcVGOq/JXuLrhXrGoal42wnFRjquvVKO1iGjWpvJXuLrhXrGo8le4uuFesaivVKO1iGjWpmdO0K0KeIikr1SjtYho1qYVS8yoe4I4pGdO0K0KeIikZ07QrQp4iKQVS8yoe4I4pEtEvZ92kFmpFUvMqHuCOKSMQE6abZa/q0tEvZ92kFmpS0S9n3aQWamMQE6abZa/q204qI5qny2wjEBOmm2Wv6uxM8SHK6OFsm04qI5qny2wbTiojmqfLbCxM8SHK6OFsnsuEoB0pgW1sTPEhyujhbJlLleAOqYQtXsuEoB0pgW1")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ow57h"]
+_surfaces = [{
+"aabb": AABB(0.049443875, 0.2748324, -0.5060458, 0.51569694, 0.53491235, 0.20956498),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("qYVKPaqbSz84jAG/RIFSPW9LTz/7De++AP06Prz4SD/3hvG+RIFSPW9LTz/7De++93ZEPvSTTT94r9G+AP06Prz4SD/3hvG+AP06Prz4SD/3hvG+93ZEPvSTTT94r9G+FIaePuHqPj/lT+G+93ZEPvSTTT94r9G+PBWnPjxIQz+4Abi+FIaePuHqPj/lT+G+FIaePuHqPj/lT+G+PBWnPjxIQz+4Abi+fzbWPtQFLj8MidO+PBWnPjxIQz+4Abi+1EPhPmNSMT9i+qS+fzbWPtQFLj8MidO+fzbWPtQFLj8MidO+1EPhPmNSMT9i+qS+HFb/Pj+hFz+WzMi+1EPhPmNSMT9i+qS+1YYFP1qJGT/sPZq+HFb/Pj+hFz+WzMi+HFb/Pj+hFz+WzMi+1YYFP1qJGT/sPZq+cCALP1o0+z6DGsG+1YYFP1qJGT/sPZq+fHQQP7lk/D5WzJe+cCALP1o0+z6DGsG+cCALP1o0+z6DGsG+fHQQP7lk/D5WzJe+UZMMP74ZxD6n2Lu+fHQQP7lk/D5WzJe+Eq0QPxRmwz4oAZy+UZMMP74ZxD6n2Lu+UZMMP74ZxD6n2Lu+Eq0QPxRmwz4oAZy+wv4DPzgrjj428be+Eq0QPxRmwz4oAZy+AHUGP9W2jD7A5qO+wv4DPzgrjj428be+m3F4LSwDdNI7cdwrdgUd0jFspy8wDOHTO3HcK3YFHdK8ZigyVxX31DFspy8wDOHTMWynLzAM4dO8ZigyVxX31HNd2jliJRTXvGYoMlcV99QHWFM9DDOo13Nd2jliJRTXc13aOWIlFNcHWFM9DDOo1+lO+kWjTe/ZB1hTPQwzqNdISZZKs1v72elO+kWjTe/Z6U76RaNN79lISZZKs1v72U0/MVV8dWPYSEmWSrNb+9kLOXJbS4Il1U0/MVV8dWPYTT8xVXx1Y9gLOXJbS4Il1ags4Glik1DJCzlyW0uCJdXMJAtzK5ivw6gs4Glik1DJqCzgaWKTUMnMJAtzK5ivwzMhiYiClvO4zCQLcyuYr8M0KU2SDJJ0tDMhiYiClvO4MyGJiIKW87g0KU2SDJJ0tC0w0pr4izSwNClNkgySdLQ8MLKaNIw+sC0w0pr4izSw")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_o1gbj"]
+_surfaces = [{
+"aabb": AABB(0.05831304, 0.32312974, -0.20548876, 0.5267808, 0.53969777, 0.20956503),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("p9luPY5iXD+la1K+Me5vPUTiXD+4Viq+9YVLPqfPVj+vSC++Me5vPUTiXD+4Viq+AclLPijyVj9jM9+99YVLPqfPVj+vSC++9YVLPqfPVj+vSC++AclLPijyVj9jM9+9ybSnPkykSj+N2g6+AclLPijyVj9jM9+9ndmmPlQrSj/O+HC9ybSnPkykSj+N2g6+ybSnPkykSj+N2g6+ndmmPlQrSj/O+HC9LFzfPii5OD+1mea9ndmmPlQrSj/O+HC9t7rcPhnYNz9EfLG8LFzfPii5OD+1mea9LFzfPii5OD+1mea9t7rcPhnYNz9EfLG8OqgEPz1HIj/cp7u9t7rcPhnYNz9EfLG8fJACP290IT8Amza6OqgEPz1HIj/cp7u9OqgEPz1HIj/cp7u9fJACP290IT8Amza6rZcRP82/CD+O35y9fJACP290IT8Amza6x04PP6lUCD9AkoU7rZcRP82/CD+O35y9rZcRP82/CD+O35y9x04PP6lUCD9AkoU7tcgVP5Fi2z4h2Ie9x04PP6lUCD9AkoU7aPMTP/9k2z5gooe7tcgVP5Fi2z4h2Ie9tcgVP5Fi2z4h2Ie9aPMTP/9k2z5gooe78QARP0NxpT64dHC9aPMTP/9k2z5gooe72u4PP7LYpT4EQqC88QARP0NxpT64dHC9Z27xFuURL8oHbiwVZRJKyTRoMRreGtrLB24sFWUSSsnTYdAdoCTnzTRoMRreGtrLNGgxGt4a2svTYdAdoCTnzcVWoie0M0PR02HQHaAk580oUBwsvDs90sVWoie0M0PRxVaiJ7QzQ9EoUBwsvDs90gBGRzUsSbnTKFAcLLw7PdLYP9A5+U+70wBGRzUsSbnTAEZHNSxJudPYP9A5+U+70xI1nkMbXCnT2D/QOflPu9ORLuRIyWH60RI1nkMbXCnTEjWeQxtcKdORLuRIyWH60VUh8VSya1bOkS7kSMlh+tEyGRJcem83y1Uh8VSya1bOVSHxVLJrVs4yGRJcem83y+4FgG0Qcz/CMhkSXHpvN8syBpySVnM5vO4FgG0Qcz/C7gWAbRBzP8IyBpySVnM5vMEQBZwociK3MgacklZzObytELmbZ3Iyt8EQBZwociK3")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_6xtxb"]
+_surfaces = [{
+"aabb": AABB(0.054304168, 0.38613775, 0.095068336, 0.4442435, 0.45419237, 0.20956507),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("m3VjPeAfVz8ws8I9DG5ePULNVD+Gbgk+rIYzPhIjUD+OfAQ+DG5ePULNVD+Gbgk+vKcrPoPWSz+MK0Q+rIYzPhIjUD+OfAQ+rIYzPhIjUD+OfAQ+vKcrPoPWSz+MK0Q+//OPPsRIRD+y6iQ+vKcrPoPWSz+MK0Q+0RWGPgBgPj8Kh3c+//OPPsRIRD+y6iQ+//OPPsRIRD+y6iQ+0RWGPgBgPj8Kh3c+GK28PuqTND9ieEA+0RWGPgBgPj8Kh3c+8tSrPrRILj/byo4+GK28PuqTND9ieEA+GK28PuqTND9ieEA+8tSrPrRILj/byo4+jpfePjsRIj9Q8VU+8tSrPrRILj/byo4+sbHIPvbzHD9Rh5k+jpfePjsRIj9Q8VU+jpfePjsRIj9Q8VU+sbHIPvbzHD9Rh5k+X/j0PlWzDT92VWU+sbHIPvbzHD9Rh5k+53zePmzMCj/p+Js+X/j0PlWzDT92VWU+X/j0PlWzDT92VWU+53zePmzMCj/p+Js+pEH/PpSq8D4s2W8+53zePmzMCj/p+Js+1vfsPnUy7z4WxJc+pEH/PpSq8D4s2W8+pEH/PpSq8D4s2W8+1vfsPnUy7z4WxJc+Fen8PtmzxT4QqHc+1vfsPnUy7z4WxJc+YZjxPhC1xj5+3o8+Fen8PtmzxT4QqHc+olupDmQhu8TdWXkOQiIfxGJVxxJBJ+/F3Vl5DkIiH8R8T8AWvSzmxmJVxxJBJ+/FYlXHEkEn78V8T8AWvSzmxpdHHR6INTbJfE/AFr0s5sY3QpUhCjpeyZdHHR6INTbJl0cdHog1Nsk3QpUhCjpeybk6DShZQSfKN0KVIQo6XsmjNVArw0SJybk6DShZQSfKuToNKFlBJ8qjNVArw0SJydEtmDFvSrjIozVQK8NEicnNKOk0lkxEx9EtmDFvSrjI0S2YMW9KuMjNKOk0lkxEx74ftDvQTzjEzSjpNJZMRMdOGnI/O1CUwb4ftDvQTzjEvh+0O9BPOMROGnI/O1CUwagOkUdtVWC7ThpyPztQlMHEB05M+lcouKgOkUdtVWC7qA6RR21VYLvEB05M+lcouBIAhFGBWRG1xAdOTPpXKLhXAJlRl1lNtRIAhFGBWRG1")
+}]
+
+[sub_resource type="SphereMesh" id="SphereMesh_l1b23"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_16ccf"]
+albedo_color = Color(0.90588236, 0.8117647, 0.6666667, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_kiyan"]
+material = SubResource("StandardMaterial3D_16ccf")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_wpclk"]
+_surfaces = [{
+"aabb": AABB(-0.13125, -0.021875, -0.091874994, 0.284375, 0.35000002, 0.19578125),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 18,
+"vertex_data": PackedByteArray("ZmYGvjMzs7zNzNQ9zcwcPjMzs7zNzNQ9HoWjvQEAqD6uR6E8zcwcPjMzs7zNzNQ9ZmYGPjMzs7z1KLy9HoWjvQEAqD6uR6E8ZmYGPjMzs7z1KLy9AADgvTMzs7z1KLy9HoWjvQEAqD6uR6E8AADgvTMzs7z1KLy9ZmYGvjMzs7zNzNQ9HoWjvQEAqD6uR6E8ZmYGvjMzs7zNzNQ9AADgvTMzs7z1KLy9ZmYGPjMzs7z1KLy9ZmYGvjMzs7zNzNQ9ZmYGPjMzs7z1KLy9zcwcPjMzs7zNzNQ9rcPe22Mjo9ofD9rIL1OipGiM5xt+DuuxHw/ayC9ToqS9XMKwinJHomiM5xt+DuuxvVzCsIpyR6IRsCWc3U3ZtWiM5xt+DuuxEbAlnN1N2bWtw97bYyOj2miM5xt+DuuxrcPe22Mjo9oRsCWc3U3Ztb1cwrCKckeircPe22Mjo9q9XMKwinJHoh8P2sgvU6Kk")
+}]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p7mmr"]
+cull_mode = 2
+albedo_color = Color(0.7176471, 0.4862745, 0.44705883, 1)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_lcfk2"]
+_surfaces = [{
+"aabb": AABB(-0.08421875, 0.02625, 0.047031254, 0.1815625, 0.21765625, 0.061249994),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_p7mmr"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 3,
+"vertex_data": PackedByteArray("4XqsvT0K1zyPwt09KVzHPT0K1zyPwt09Z2Z2vZDCeT7Yo0A94+MAAIx49ZDj4wAAjHj1kOPjAACMePWQ")
+}]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n0gkw"]
+albedo_color = Color(0.72156864, 0.8039216, 0.45882353, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_qds2c"]
+material = SubResource("StandardMaterial3D_n0gkw")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sdqvm"]
+albedo_color = Color(0.17254902, 0.12941177, 0.12156863, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_41ko1"]
+material = SubResource("StandardMaterial3D_sdqvm")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_eoo8h"]
+material = SubResource("StandardMaterial3D_16ccf")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_jdxt4"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_br1dm"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_2csa3"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_5arnv"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_h2ays"]
+_surfaces = [{
+"aabb": AABB(-0.13125, -0.021875, -0.091874994, 0.284375, 0.35000002, 0.19578125),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 18,
+"vertex_data": PackedByteArray("ZmYGvjMzs7zNzNQ9zcwcPjMzs7zNzNQ9HoWjPQEAqD6uR6E8zcwcPjMzs7zNzNQ9ZmYGPjMzs7z1KLy9HoWjPQEAqD6uR6E8ZmYGPjMzs7z1KLy9AADgvTMzs7z1KLy9HoWjPQEAqD6uR6E8AADgvTMzs7z1KLy9ZmYGvjMzs7zNzNQ9HoWjPQEAqD6uR6E8ZmYGvjMzs7zNzNQ9AADgvTMzs7z1KLy9ZmYGPjMzs7z1KLy9ZmYGvjMzs7zNzNQ9ZmYGPjMzs7z1KLy9zcwcPjMzs7zNzNQ9+8lK2wUbsdz4HnTMiExyoz12fBmhB4HL+B50zIhMcqPRXJu23mYPpj12fBmhB4HL0Vybtt5mD6ZKtBaMOFX3qj12fBmhB4HLSrQWjDhV96r7yUrbBRux3D12fBmhB4HL+8lK2wUbsdxKtBaMOFX3qtFcm7beZg+m+8lK2wUbsdzRXJu23mYPpvgedMyITHKj")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_scy44"]
+_surfaces = [{
+"aabb": AABB(-0.08421875, 0.02625, 0.047031254, 0.1815625, 0.21765625, 0.061249994),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_p7mmr"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 3,
+"vertex_data": PackedByteArray("4XqsvT0K1zyPwt09KVzHPT0K1zyPwt09Z2Z2PZDCeT7Yo0A94+MAAIx49ZDj4wAAjHj1kOPjAACMePWQ")
+}]
+
+[sub_resource type="SphereMesh" id="SphereMesh_mjch3"]
+material = SubResource("StandardMaterial3D_n0gkw")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_nvpcj"]
+material = SubResource("StandardMaterial3D_sdqvm")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_0dbv6"]
+material = SubResource("StandardMaterial3D_16ccf")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_pb5p3"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_vlrl6"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_s5ptf"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_ribd3"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_0kuav"]
+material = SubResource("StandardMaterial3D_p7mmr")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_qlp5f"]
+_surfaces = [{
+"aabb": AABB(-0.24245465, 0.79291916, 0.6166702, 0.11184433, 0.07991165, 0.05131209),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("t6FfvsD8Sj+mhyo/CEZ4vm42UT8Z3h0/tr4Fvig4WT/jACs/CEZ4vm42UT8Z3h0/CWMevtdxXz8YfR4/tr4Fvig4WT/jACs/I14QtNBrRqQdXt+zMGwnpB1e37MwbCekHV7fszBsJ6QXXq+zj2wIpB1e37MwbCek")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ntokb"]
+_surfaces = [{
+"aabb": AABB(-0.15339522, 0.7716927, 0.6332815, 0.16414794, 0.10188258, 0.12116778),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("oxMdvl4HWT+gBCg/HA4HvqGiXz+9HiI/MywwvKeNRT+XI0E/HA4HvqGiXz+9HiI/MywwPOkoTD96Vz0/MywwvKeNRT+XI0E/UHcZvCVbCahlcsG21WNMpGVywbbVY0ykZXLBttVjTKTBbbax3WyhoGVywbbVY0yk")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_m6d16"]
+_surfaces = [{
+"aabb": AABB(-0.010752725, 0.7716927, 0.6332815, 0.16414794, 0.10188258, 0.12116778),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("MywwPKeNRT+XI0E/MywwvOkoTD96Vz0/oxMdPl4HWT+gBCg/MywwvOkoTD96Vz0/HA4HPqGiXz+9HiI/oxMdPl4HWT+gBCg/aZBpsQpTK6yXjaS2wU8IrpeNpLbBTwiul42ktsFPCK6tigm8JkzEr5eNpLbBTwiu")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_7v54d"]
+_surfaces = [{
+"aabb": AABB(0.13061032, 0.79291916, 0.6166702, 0.11184433, 0.07991165, 0.05131209),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("tr4FPig4WT/jACs/CWMePtdxXz8YfR4/t6FfPsD8Sj+mhyo/CWMePtdxXz8YfR4/CEZ4Pm42UT8Z3h0/t6FfPsD8Sj+mhyo/vKHbs705lb/hoeCzhznFv+Gh4LOHOcW/4aHgs4c5xb8HouWzUTn2v+Gh4LOHOcW/")
+}]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_w7ygg"]
+material = SubResource("StandardMaterial3D_7r2un")
+top_radius = 0.115
+bottom_radius = 0.125
+height = 0.2171447
+radial_segments = 9
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_spokd"]
+material = SubResource("StandardMaterial3D_2ho4q")
+top_radius = 0.10764
+bottom_radius = 0.117
+height = 0.17911838
+radial_segments = 9
+rings = 0
+
+[sub_resource type="SphereMesh" id="SphereMesh_vhf5h"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8qvvo"]
+material = SubResource("StandardMaterial3D_7r2un")
+top_radius = 0.10028
+bottom_radius = 0.109
+height = 0.19939682
+radial_segments = 9
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_12ayp"]
+material = SubResource("StandardMaterial3D_2ho4q")
+top_radius = 0.09292
+bottom_radius = 0.101
+height = 0.16459744
+radial_segments = 9
+rings = 0
+
+[sub_resource type="SphereMesh" id="SphereMesh_g6joe"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_73amv"]
+material = SubResource("StandardMaterial3D_7r2un")
+top_radius = 0.08556
+bottom_radius = 0.093
+height = 0.18588062
+radial_segments = 9
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8qqkm"]
+material = SubResource("StandardMaterial3D_2ho4q")
+top_radius = 0.0782
+bottom_radius = 0.085
+height = 0.15353864
+radial_segments = 9
+rings = 0
+
+[sub_resource type="SphereMesh" id="SphereMesh_x3oty"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_nbmj4"]
+material = SubResource("StandardMaterial3D_7r2un")
+top_radius = 0.07084
+bottom_radius = 0.077
+height = 0.1409135
+radial_segments = 9
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_tdhti"]
+material = SubResource("StandardMaterial3D_2ho4q")
+top_radius = 0.06348
+bottom_radius = 0.069
+height = 0.1167474
+radial_segments = 9
+rings = 0
+
+[sub_resource type="SphereMesh" id="SphereMesh_ps1mw"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_1gcfw"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_g0dfk"]
+_surfaces = [{
+"aabb": AABB(-0.34103325, 0.51813495, -0.48424608, 0.31119642, 0.38563454, 0.1974163),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("W2z0vAu1ZD8a7/e+xA7+vHBdZz8PDuW+7qzhvXjOYj9ZYue+xA7+vHBdZz8PDuW+0hztvZogZj9nY8m+7qzhvXjOYj9ZYue+7qzhvXjOYj9ZYue+0hztvZogZj9nY8m+X1I/vuaOWz/sG9i+0hztvZogZj9nY8m+3qZJvm60Xj++MrG+X1I/vuaOWz/sG9i+X1I/vuaOWz/sG9i+3qZJvm60Xj++MrG+MkSBvtZgTz+HIcu+3qZJvm60Xj++MrG+je+HvrTBUT/ORZ++MkSBvtZgTz+HIcu+MkSBvtZgTz+HIcu+je+HvrTBUT/ORZ++ERWavgw8Pz9mBMG+je+HvrTBUT/ORZ++JCehvvCbQD+sKJW+ERWavgw8Pz9mBMG+ERWavgw8Pz9mBMG+JCehvvCbQD+sKJW+XOmnvnB4LD+IxLm+JCehvvCbQD+sKJW+nleuvifmLD9a25K+XOmnvnB4LD+IxLm+XOmnvnB4LD+IxLm+nleuvifmLD9a25K++Kipvn+bGD+x0LS+nleuvifmLD9a25K+6ZuuvrxaGD/A0Za++Kipvn+bGD+x0LS++Kipvn+bGD+x0LS+6ZuuvrxaGD/A0Za+802fvroqBT8wI7G+6ZuuvrxaGD/A0Za+l0aivn6kBD8lQp6+802fvroqBT8wI7G+h1Ut7l0Xf6rPVsvtAxdoqyFS6+e2HI6qz1bL7QMXaKt4Tq7h5yLOqiFS6+e2HI6qIVLr57Ycjqp4Tq7h5yLOqpFFP9cdMvSpeE6u4ecizqpdQV/RBDyfqZFFP9cdMvSpkUU/1x0y9KldQV/RBDyfqSA4j8cuS6GpXUFf0QQ8n6kqM7LBKlNfqiA4j8cuS6GpIDiPxy5LoakqM7LBKlNfqoMoS7cZX9WsKjOywSpTX6pQIvOw2GT6roMoS7cZX9WsgyhLtxlf1axQIvOw2GT6rnsUXKQgbLa0UCLzsNhk+q7wC5ecOG7CuHsUXKQgbLa0exRcpCBstrTwC5ecOG7CuNwH+WYaboTC8AuXnDhuwrjfEA5fY23oxtwH+WYaboTC3Af5ZhpuhMLfEA5fY23oxskYHVhSa2XK3xAOX2Nt6MauGBVYPGtUyskYHVhSa2XK")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_t38rr"]
+_surfaces = [{
+"aabb": AABB(-0.35307384, 0.552954, -0.2011126, 0.31788492, 0.3890844, 0.19741632),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("PiIQvVzNcD928E2+HskQvW4pcT9fLii+raH1varIbD/y1iy+HskQvW4pcT9fLii+l/L1vYrhbD8dsuG9raH1varIbD/y1iy+raH1varIbD/y1iy+l/L1vYrhbD8dsuG9b2dKvrYCZD8ZSg6+l/L1vYrhbD8dsuG96V5JvoCrYz9674C9b2dKvrYCZD8ZSg6+b2dKvrYCZD8ZSg6+6V5JvoCrYz9674C9R8mGvrQXVz+equi96V5JvoCrYz9674C94TKFvnR1Vj/o7uS8R8mGvrQXVz+equi9R8mGvrQXVz+equi94TKFvnR1Vj/o7uS8fBqgvkzpRj8ZNsC94TKFvnR1Vj/o7uS85ZOdvlJRRj+gOQa8fBqgvkzpRj8ZNsC9fBqgvkzpRj8ZNsC95ZOdvlJRRj+gOQa8D7evvrOBND+gNqO95ZOdvlJRRj+gOQa8JPWsvnY0ND9APXK7D7evvrOBND+gNqO9D7evvrOBND+gNqO9JPWsvnY0ND9APXK7GMa0vioAIT9GZ4+9JPWsvnY0ND9APXK7s4+yvgsBIT8AXDu8GMa0vioAIT9GZ4+9GMa0vioAIT9GZ4+9s4+yvgsBIT8AXDu8JAGvvmWODT9DsYC9s4+yvgsBIT8AXDu8Vratvq2zDT9UtNS8JAGvvmWODT9DsYC9TWdT624VVrWUaPvq5RZ1tb1ihuQyILmylGj76uUWdbX5XbjdjCp5sL1ihuQyILmyvWKG5DIgubL5XbjdjCp5sFNTLtIqOySt+V243YwqebBlTrbLZkT4q1NTLtIqOyStU1Mu0io7JK1lTrbLZkT4q8ZEa8FTU7uqZU62y2ZE+Kv0P3S7rluWqsZEa8FTU7uqxkRrwVNTu6r0P3S7rluWqv413rBlaYKr9D90u65blqqiMKyqwXCnrP413rBlaYKr/jXesGVpgquiMKyqwXCnrM8kH562fJqwojCsqsFwp6zzHaCWJoIhtM8kH562fJqwzyQfnrZ8mrDzHaCWJoIhtJgNLoUfiBy98x2gliaCIbS5DZR6IYhtwpgNLoUfiBy9mA0uhR+IHL25DZR6IYhtwm4WMHG0hVbHuQ2UeiGIbcIyFkRxkoVNx24WMHG0hVbH")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_awu27"]
+_surfaces = [{
+"aabb": AABB(-0.3008477, 0.59837836, 0.08202091, 0.26807794, 0.32744104, 0.19741634),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("jkIJvYACbT+U+qc9lTkGvdJVaz/AfvM9XqvYveX4Zz+cLeo9lTkGvdJVaz/AfvM9iyvPvXjfZD+wFDE+XqvYveX4Zz+cLeo9XqvYveX4Zz+cLeo9iyvPvXjfZD+wFDE+jLwtvl9tXz+moxM+iyvPvXjfZD+wFDE+ttMhvsYqWz8CdmE+jLwtvl9tXz+moxM+jLwtvl9tXz+moxM+ttMhvsYqWz8CdmE+bLZjvp8aVD9wmC0+ttMhvsYqWz8CdmE+HGJPvg2RTz/xp4I+bLZjvp8aVD9wmC0+bLZjvp8aVD9wmC0+HGJPvg2RTz/xp4I+oFKGvlzCRj+y0kE+HGJPvg2RTz/xp4I+jzdyvngSQz8TxYw+oFKGvlzCRj+y0kE+oFKGvlzCRj+y0kE+jzdyvngSQz8TxYw+rdOTvoATOD9uUlA+jzdyvngSQz8TxYw+i0KGvur7NT9mEo8+rdOTvoATOD9uUlA+rdOTvoATOD9uUlA+i0KGvur7NT9mEo8+tgiavvyrKD8cOlo+i0KGvur7NT9mEo8+fP+OvmgkKD8AHIs+tgiavvyrKD8cOlo+tgiavvyrKD8cOlo+fP+OvmgkKD8AHIs+Tp6YvlMvGT8elWE+fP+OvmgkKD8AHIs+TcqRvguMGT+aq4M+Tp6YvlMvGT8elWE+Km5D3TAozrVTbtLbISqWtUJpu9Y7MSizU27S2yEqlrWBZInQXTqtsEJpu9Y7MSizQmm71jsxKLOBZInQXTqtsPxb0Mc5SCmtgWSJ0F06rbDnV07CYVFeq/xb0Mc5SCmt/FvQxzlIKa3nV07CYVFeq45QW7ofXzap51dOwmFRXqvETDm1SmgYqI5QW7ofXzapjlBbuh9fNqnETDm1SmgYqLlFLq2gdjSnxEw5tUpoGKjwQSqoxX/sprlFLq2gdjSnuUUuraB2NKfwQSqoxX/spmM6E5+LjHqs8EEqqMV/7KY1NrSZ3pE1r2M6E5+LjHqsYzoTn4uMeqw1NrSZ3pE1rzItPY6dmWa0NTa0md6RNa8AKIyHpJw1tzItPY6dmWa0Mi09jp2ZZrQAKIyHpJw1t0EiEYAln0m6ACiMh6ScNbc7IlOA6J5CukEiEYAln0m6")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_y3gqe"]
+_surfaces = [{
+"aabb": AABB(0.029836824, 0.51813495, -0.48424608, 0.31119642, 0.38563454, 0.1974163),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("W2z0PAu1ZD8a7/e+xA7+PHBdZz8PDuW+7qzhPXjOYj9ZYue+xA7+PHBdZz8PDuW+0hztPZogZj9nY8m+7qzhPXjOYj9ZYue+7qzhPXjOYj9ZYue+0hztPZogZj9nY8m+X1I/PuaOWz/sG9i+0hztPZogZj9nY8m+3qZJPm60Xj++MrG+X1I/PuaOWz/sG9i+X1I/PuaOWz/sG9i+3qZJPm60Xj++MrG+MkSBPtZgTz+HIcu+3qZJPm60Xj++MrG+je+HPrTBUT/ORZ++MkSBPtZgTz+HIcu+MkSBPtZgTz+HIcu+je+HPrTBUT/ORZ++ERWaPgw8Pz9mBMG+je+HPrTBUT/ORZ++JCehPvCbQD+sKJW+ERWaPgw8Pz9mBMG+ERWaPgw8Pz9mBMG+JCehPvCbQD+sKJW+XOmnPnB4LD+IxLm+JCehPvCbQD+sKJW+nleuPifmLD9a25K+XOmnPnB4LD+IxLm+XOmnPnB4LD+IxLm+nleuPifmLD9a25K++KipPn+bGD+x0LS+nleuPifmLD9a25K+6ZuuPrxaGD/A0Za++KipPn+bGD+x0LS++KipPn+bGD+x0LS+6ZuuPrxaGD/A0Za+802fProqBT8wI7G+6ZuuPrxaGD/A0Za+l0aiPn6kBD8lQp6+802fProqBT8wI7G+Lm53Kj0ME9LLbS8psQ2s0etn3i2IFW7Ty20vKbENrNGuYYYxeR9X1Otn3i2IFW7T62feLYgVbtOuYYYxeR9X1D9XbjpxNdLWrmGGMXkfV9RgUaE+XkP91z9XbjpxNdLWP1duOnE10tZgUaE+XkP9149H3kc9WefYYFGhPl5D/deyQdVM/WNV2I9H3kc9WefYj0feRz1Z59iyQdVM/WNV2Es3e1fodt3VskHVTP1jVdj0MK9dr39X00s3e1fodt3VSzd7V+h23dX0MK9dr39X01wkg2tZjK/J9DCvXa9/V9OXHA50/o/OxFwkg2tZjK/JXCSDa1mMr8mXHA50/o/OxAYZ3IcckMi6lxwOdP6PzsTxIN6Q0IxltgYZ3IcckMi6BhnchxyQyLrxIN6Q0IxltuInyJghiEuy8SDekNCMZbbqJ62YUYhWsuInyJghiEuy")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_bn6i6"]
+_surfaces = [{
+"aabb": AABB(0.035188906, 0.552954, -0.2011126, 0.31788492, 0.3890844, 0.19741632),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("PiIQPVzNcD928E2+HskQPW4pcT9fLii+raH1ParIbD/y1iy+HskQPW4pcT9fLii+l/L1PYrhbD8dsuG9raH1ParIbD/y1iy+raH1ParIbD/y1iy+l/L1PYrhbD8dsuG9b2dKPrYCZD8ZSg6+l/L1PYrhbD8dsuG96V5JPoCrYz9674C9b2dKPrYCZD8ZSg6+b2dKPrYCZD8ZSg6+6V5JPoCrYz9674C9R8mGPrQXVz+equi96V5JPoCrYz9674C94TKFPnR1Vj/o7uS8R8mGPrQXVz+equi9R8mGPrQXVz+equi94TKFPnR1Vj/o7uS8fBqgPkzpRj8ZNsC94TKFPnR1Vj/o7uS85ZOdPlJRRj+gOQa8fBqgPkzpRj8ZNsC9fBqgPkzpRj8ZNsC95ZOdPlJRRj+gOQa8D7evPrOBND+gNqO95ZOdPlJRRj+gOQa8JPWsPnY0ND9APXK7D7evPrOBND+gNqO9D7evPrOBND+gNqO9JPWsPnY0ND9APXK7GMa0PioAIT9GZ4+9JPWsPnY0ND9APXK7s4+yPgsBIT8AXDu8GMa0PioAIT9GZ4+9GMa0PioAIT9GZ4+9s4+yPgsBIT8AXDu8JAGvPmWODT9DsYC9s4+yPgsBIT8AXDu8VratPq2zDT9UtNS8JAGvPmWODT9DsYC9VGuxGHAVqMr7amoX+haRyodkQR1lIFjN+2pqF/oWkcq5XQUifiqAz4dkQR1lIFjNh2RBHWUgWM25XQUifiqAzy9SrCysOrDSuV0FIn4qgM+2S5kx2EKJ0y9SrCysOrDSL1KsLKw6sNK2S5kx2EKJ02tBODt/UHvUtkuZMdhCidN0OwtAJlc71GtBODt/UHvUa0E4O39Qe9R0OwtAJlc71N8wAUqvYgLTdDsLQCZXO9StKl1P7WeU0d8wAUqvYgLT3zABSq9iAtOtKl1P7WeU0R8eMFvAcJPNrSpdT+1nlNGgFgtiC3SDyh8eMFvAcJPNHx4wW8Bwk82gFgtiC3SDyi8FZ3Jad0fCoBYLYgt0g8prBbmNdnf/vC8FZ3Jad0fCLwVnclp3R8JrBbmNdnf/vM8ObZZqdmi4awW5jXZ3/7y6DjKWl3Z1uM8ObZZqdmi4")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_mm1fw"]
+_surfaces = [{
+"aabb": AABB(0.03276976, 0.59837836, 0.08202091, 0.26807794, 0.32744104, 0.19741634),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("jkIJPYACbT+U+qc9lTkGPdJVaz/AfvM9XqvYPeX4Zz+cLeo9lTkGPdJVaz/AfvM9iyvPPXjfZD+wFDE+XqvYPeX4Zz+cLeo9XqvYPeX4Zz+cLeo9iyvPPXjfZD+wFDE+jLwtPl9tXz+moxM+iyvPPXjfZD+wFDE+ttMhPsYqWz8CdmE+jLwtPl9tXz+moxM+jLwtPl9tXz+moxM+ttMhPsYqWz8CdmE+bLZjPp8aVD9wmC0+ttMhPsYqWz8CdmE+HGJPPg2RTz/xp4I+bLZjPp8aVD9wmC0+bLZjPp8aVD9wmC0+HGJPPg2RTz/xp4I+oFKGPlzCRj+y0kE+HGJPPg2RTz/xp4I+jzdyPngSQz8TxYw+oFKGPlzCRj+y0kE+oFKGPlzCRj+y0kE+jzdyPngSQz8TxYw+rdOTPoATOD9uUlA+jzdyPngSQz8TxYw+i0KGPur7NT9mEo8+rdOTPoATOD9uUlA+rdOTPoATOD9uUlA+i0KGPur7NT9mEo8+tgiaPvyrKD8cOlo+i0KGPur7NT9mEo8+fP+OPmgkKD8AHIs+tgiaPvyrKD8cOlo+tgiaPvyrKD8cOlo+fP+OPmgkKD8AHIs+Tp6YPlMvGT8elWE+fP+OPmgkKD8AHIs+TcqRPguMGT+aq4M+Tp6YPlMvGT8elWE+Q13UESAiLsfSW6sR9iLLxrxWvRYRKenI0lurEfYiy8aJUH0bsy9byrxWvRYRKenIvFa9FhEp6ciJUH0bsy9bytFHAyRROubMiVB9G7MvW8pPQhgozz9dzdFHAyRROubM0UcDJFE65sxPQhgozz9dzVw6cS98SCrOT0IYKM8/Xc06NTozwUzHzVw6cS98SCrOXDpxL3xIKs46NTozwUzHzS4tRTqXU/vMOjU6M8FMx80rKA4+k1bIyy4tRTqXU/vMLi1FOpdT+8wrKA4+k1bIyxQfnEU5WxbJKygOPpNWyMu1GclJtlzrxhQfnEU5WxbJFB+cRTlbFsm1GclJtlzrxj0OzFKRXV/BtRnJSbZc68aMB/9X+l7LvT0OzFKRXV/BPQ7MUpFdX8GMB/9X+l7LvREAvV3RYFi6jAf/V/pey71UAMRd8GCIuhEAvV3RYFi6")
+}]
+
+[sub_resource type="SphereMesh" id="SphereMesh_4aeht"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_t4nlv"]
+material = SubResource("StandardMaterial3D_16ccf")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2tjxi"]
+_surfaces = [{
+"aabb": AABB(-0.10874999, -0.018125, -0.076124996, 0.235625, 0.29, 0.16221875),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 18,
+"vertex_data": PackedByteArray("UbjeveF6lLzrUbA9hesBPuF6lLzrUbA97nyHvTMziz7KoYU8hesBPuF6lLzrUbA9UbjePeF6lLxs55u97nyHvTMziz7KoYU8UbjePeF6lLxs55u9mpm5veF6lLxs55u97nyHvTMziz7KoYU8mpm5veF6lLxs55u9UbjeveF6lLzrUbA97nyHvTMziz7KoYU8UbjeveF6lLzrUbA9mpm5veF6lLxs55u9UbjePeF6lLxs55u9UbjeveF6lLzrUbA9UbjePeF6lLxs55u9hesBPuF6lLzrUbA9rcPe22Mjo9ofD9rIL1OipGiM5xt+DuuxHw/ayC9ToqS9XMKwinJHomiM5xt+DuuxvVzCsIpyR6IRsCWc3U3ZtWiM5xt+DuuxEbAlnN1N2bWtw97bYyOj2miM5xt+DuuxrcPe22Mjo9oRsCWc3U3Ztb1cwrCKckeircPe22Mjo9q9XMKwinJHoh8P2sgvU6Kk")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_5koux"]
+_surfaces = [{
+"aabb": AABB(-0.06978125, 0.02175, 0.038968753, 0.1504375, 0.18034375, 0.05074999),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_p7mmr"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 3,
+"vertex_data": PackedByteArray("eemOvQ4tsjx2vrc9Gy+lPQ4tsjx2vrc99ihMvarxTj6znR894+MAAIx49ZDj4wAAjHj1kOPjAACMePWQ")
+}]
+
+[sub_resource type="SphereMesh" id="SphereMesh_o0e5c"]
+material = SubResource("StandardMaterial3D_n0gkw")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_p8bw8"]
+material = SubResource("StandardMaterial3D_sdqvm")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_ouh8m"]
+material = SubResource("StandardMaterial3D_16ccf")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_yyfxb"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_8wta3"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_dgpg5"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_imhiu"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_7n8pt"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_dfc1o"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_bqdx6"]
+_surfaces = [{
+"aabb": AABB(-0.10874999, -0.018125, -0.076124996, 0.235625, 0.29, 0.16221875),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 18,
+"vertex_data": PackedByteArray("UbjeveF6lLzrUbA9hesBPuF6lLzrUbA97nyHPTMziz7KoYU8hesBPuF6lLzrUbA9UbjePeF6lLxs55u97nyHPTMziz7KoYU8UbjePeF6lLxs55u9mpm5veF6lLxs55u97nyHPTMziz7KoYU8mpm5veF6lLxs55u9UbjeveF6lLzrUbA97nyHPTMziz7KoYU8UbjeveF6lLzrUbA9mpm5veF6lLxs55u9UbjePeF6lLxs55u9UbjeveF6lLzrUbA9UbjePeF6lLxs55u9hesBPuF6lLzrUbA9+8lK2wUbsdz4HnTMiExyoz12fBmhB4HL+B50zIhMcqPRXJu23mYPpj12fBmhB4HL0Vybtt5mD6ZKtBaMOFX3qj12fBmhB4HLSrQWjDhV96r7yUrbBRux3D12fBmhB4HL+8lK2wUbsdxKtBaMOFX3qtFcm7beZg+m+8lK2wUbsdzRXJu23mYPpvgedMyITHKj")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ye8tb"]
+_surfaces = [{
+"aabb": AABB(-0.06978125, 0.02175, 0.038968753, 0.1504375, 0.18034375, 0.05074999),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_p7mmr"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 3,
+"vertex_data": PackedByteArray("eemOvQ4tsjx2vrc9Gy+lPQ4tsjx2vrc99ihMParxTj6znR894+MAAIx49ZDj4wAAjHj1kOPjAACMePWQ")
+}]
+
+[sub_resource type="SphereMesh" id="SphereMesh_3vhyg"]
+material = SubResource("StandardMaterial3D_n0gkw")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_3tqva"]
+material = SubResource("StandardMaterial3D_sdqvm")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_xsuch"]
+material = SubResource("StandardMaterial3D_16ccf")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_duhi8"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_a8q14"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_lay2r"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_4sx8j"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_vcugd"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_n5ykq"]
+material = SubResource("StandardMaterial3D_7r2un")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="SphereMesh" id="SphereMesh_jl4nk"]
+material = SubResource("StandardMaterial3D_p7mmr")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_pqyuc"]
+_surfaces = [{
+"aabb": AABB(-0.20089099, 1.0401585, 0.55645466, 0.092671014, 0.072776794, 0.044691205),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("eks5vuojhT8aexk/XrZNvpz5hz/Qcw4/b6Ldvfieiz+y5Bk/XrZNvpz5hz/Qcw4/HTwDvqp0jj9L/g4/b6Ldvfieiz+y5Bk/QFwAsg9wP6M7XNGxcHAgoztc0bFwcCCjO1zRsXBwIKM1XKGx0HABoztc0bFwcCCj")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_4xere"]
+_surfaces = [{
+"aabb": AABB(-0.12709889, 1.0208273, 0.5709226, 0.13600829, 0.092785954, 0.10553324),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("NiYCvsCIiz8MSxc/Pc7fveGKjj/8JxI/vfgRvHiqgj82LC0/Pc7fveGKjj/8JxI/vfgRPJishT+H3Sk/vfgRvHiqgj82LC0/tnZ4uphd56aHcRa1kGYTo4dxFrWQZhOjh3EWtZBmE6OibAGw9G9Tn4dxFrWQZhOj")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_u64rs"]
+_surfaces = [{
+"aabb": AABB(-0.0089094015, 1.0208273, 0.5709226, 0.13600829, 0.092785954, 0.10553324),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("vfgRPHiqgj82LC0/vfgRvJishT+H3Sk/NiYCPsCIiz8MSxc/vfgRvJishT+H3Sk/Pc7fPeGKjj/8JxI/NiYCPsCIiz8MSxc/bpG/r+FTpat3jvm03FBvrXeO+bTcUG+td475tNxQb61oi1y6hk0br3eO+bTcUG+t")
+}]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_6hrj6"]
+_surfaces = [{
+"aabb": AABB(0.108219974, 1.0401585, 0.55645466, 0.092671014, 0.072776794, 0.044691205),
+"format": 34359738375,
+"material": SubResource("StandardMaterial3D_2ho4q"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("b6LdPfieiz+y5Bk/HTwDPqp0jj9L/g4/eks5PuojhT8aexk/HTwDPqp0jj9L/g4/XrZNPpz5hz/Qcw4/eks5PuojhT8aexk/nKPNsRk7p7/Do9Gx5zrZv8Oj0bHnOtm/w6PRsec62b/qo9WxzzoLwMOj0bHnOtm/")
+}]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_x4omn"]
+material = SubResource("StandardMaterial3D_7r2un")
+top_radius = 0.115
+bottom_radius = 0.125
+height = 0.18122816
+radial_segments = 9
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_lhajp"]
+material = SubResource("StandardMaterial3D_2ho4q")
+top_radius = 0.10764
+bottom_radius = 0.117
+height = 0.14973216
+radial_segments = 9
+rings = 0
+
+[sub_resource type="SphereMesh" id="SphereMesh_777gt"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_naop3"]
+material = SubResource("StandardMaterial3D_7r2un")
+top_radius = 0.10028
+bottom_radius = 0.109
+height = 0.17787781
+radial_segments = 9
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_svhcw"]
+material = SubResource("StandardMaterial3D_2ho4q")
+top_radius = 0.09292
+bottom_radius = 0.101
+height = 0.14699104
+radial_segments = 9
+rings = 0
+
+[sub_resource type="SphereMesh" id="SphereMesh_6b30e"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jjgxs"]
+material = SubResource("StandardMaterial3D_7r2un")
+top_radius = 0.08556
+bottom_radius = 0.093
+height = 0.1574139
+radial_segments = 9
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_du5b3"]
+material = SubResource("StandardMaterial3D_2ho4q")
+top_radius = 0.0782
+bottom_radius = 0.085
+height = 0.13024765
+radial_segments = 9
+rings = 0
+
+[sub_resource type="SphereMesh" id="SphereMesh_v2b5j"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_nv6k8"]
+material = SubResource("StandardMaterial3D_7r2un")
+top_radius = 0.07084
+bottom_radius = 0.077
+height = 0.118685395
+radial_segments = 9
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_kxwu2"]
+material = SubResource("StandardMaterial3D_2ho4q")
+top_radius = 0.06348
+bottom_radius = 0.069
+height = 0.09856075
+radial_segments = 9
+rings = 0
+
+[sub_resource type="SphereMesh" id="SphereMesh_tgfrs"]
+material = SubResource("StandardMaterial3D_2ho4q")
+radial_segments = 12
+rings = 6
+
+[node name="FarmCats" type="Node3D" unique_id=1824805099]
+
+[node name="ChubbyTabby" type="Node3D" parent="." unique_id=520759445]
+transform = Transform3D(0.7880108, 0, 0.6156615, 0, 1, 0, -0.6156615, 0, 0.7880108, -3.7, 0, 4.25)
+
+[node name="Coat" type="MeshInstance3D" parent="ChubbyTabby" unique_id=216454181]
+transform = Transform3D(1.16, 0, 0, 0, 0.86, 0, 0, 0, 1.38, 0, 0.43, -0.13)
+mesh = SubResource("SphereMesh_0bmdn")
+
+[node name="TabbyStripe" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1910905353]
+mesh = SubResource("ArrayMesh_omrjq")
+
+[node name="TabbyStripe2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1104230798]
+mesh = SubResource("ArrayMesh_m5rcu")
+
+[node name="TabbyStripe3" type="MeshInstance3D" parent="ChubbyTabby" unique_id=198644427]
+mesh = SubResource("ArrayMesh_622k8")
+
+[node name="TabbyStripe4" type="MeshInstance3D" parent="ChubbyTabby" unique_id=717083183]
+mesh = SubResource("ArrayMesh_ow57h")
+
+[node name="TabbyStripe5" type="MeshInstance3D" parent="ChubbyTabby" unique_id=357435189]
+mesh = SubResource("ArrayMesh_o1gbj")
+
+[node name="TabbyStripe6" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1486934290]
+mesh = SubResource("ArrayMesh_6xtxb")
+
+[node name="Head" type="MeshInstance3D" parent="ChubbyTabby" unique_id=290138602]
+transform = Transform3D(0.7, 0, 0, 0, 0.56, 0, 0, 0, 0.62, 0, 0.65, 0.46)
+mesh = SubResource("SphereMesh_l1b23")
+
+[node name="Bib" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1483690363]
+transform = Transform3D(0.52, 0, 0, 0, 0.56, 0, 0, 0, 0.44, 0, 0.39000002, 0.4)
+mesh = SubResource("SphereMesh_kiyan")
+
+[node name="Ear" type="MeshInstance3D" parent="ChubbyTabby" unique_id=616811176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2135, 0.84319997, 0.425)
+mesh = SubResource("ArrayMesh_wpclk")
+
+[node name="InnerEar" type="MeshInstance3D" parent="ChubbyTabby" unique_id=493277065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2135, 0.84319997, 0.425)
+mesh = SubResource("ArrayMesh_lcfk2")
+
+[node name="Eye" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1084658458]
+transform = Transform3D(0.174, 0, 0, 0, 0.074, 0, 0, 0, 0.048, -0.182, 0.68799996, 0.7173)
+mesh = SubResource("SphereMesh_qds2c")
+
+[node name="Pupil" type="MeshInstance3D" parent="ChubbyTabby" unique_id=965883510]
+transform = Transform3D(0.036, 0, 0, 0, 0.068, 0, 0, 0, 0.022, -0.182, 0.68799996, 0.7383)
+mesh = SubResource("SphereMesh_41ko1")
+
+[node name="Cheek" type="MeshInstance3D" parent="ChubbyTabby" unique_id=757764537]
+transform = Transform3D(0.242, 0, 0, 0, 0.144, 0, 0, 0, 0.136, -0.0875, 0.569, 0.7483)
+mesh = SubResource("SphereMesh_eoo8h")
+
+[node name="CheekStripe" type="MeshInstance3D" parent="ChubbyTabby" unique_id=933128535]
+transform = Transform3D(0.12269757, 0, 0.039143503, 0, 0.036, 0, -0.08276055, 0, 0.058032632, -0.29749998, 0.644, 0.6181)
+mesh = SubResource("SphereMesh_jdxt4")
+
+[node name="CheekStripe2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1282314654]
+transform = Transform3D(0.12269757, 0, 0.039143503, 0, 0.036, 0, -0.08276055, 0, 0.058032632, -0.29749998, 0.592, 0.6181)
+mesh = SubResource("SphereMesh_br1dm")
+
+[node name="Paw" type="MeshInstance3D" parent="ChubbyTabby" unique_id=179804955]
+transform = Transform3D(0.3, 0, 0, 0, 0.188, 0, 0, 0, 0.34, -0.29, 0.095, -0.42)
+mesh = SubResource("SphereMesh_2csa3")
+
+[node name="Paw2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1258480756]
+transform = Transform3D(0.3, 0, 0, 0, 0.188, 0, 0, 0, 0.34, -0.29, 0.095, 0.45)
+mesh = SubResource("SphereMesh_5arnv")
+
+[node name="Ear2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1233759525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2135, 0.84319997, 0.425)
+mesh = SubResource("ArrayMesh_h2ays")
+
+[node name="InnerEar2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1062571941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2135, 0.84319997, 0.425)
+mesh = SubResource("ArrayMesh_scy44")
+
+[node name="Eye2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=2114256828]
+transform = Transform3D(0.174, 0, 0, 0, 0.074, 0, 0, 0, 0.048, 0.182, 0.68799996, 0.7173)
+mesh = SubResource("SphereMesh_mjch3")
+
+[node name="Pupil2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=805338691]
+transform = Transform3D(0.036, 0, 0, 0, 0.068, 0, 0, 0, 0.022, 0.182, 0.68799996, 0.7383)
+mesh = SubResource("SphereMesh_nvpcj")
+
+[node name="Cheek2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=367925265]
+transform = Transform3D(0.242, 0, 0, 0, 0.144, 0, 0, 0, 0.136, 0.0875, 0.569, 0.7483)
+mesh = SubResource("SphereMesh_0dbv6")
+
+[node name="CheekStripe3" type="MeshInstance3D" parent="ChubbyTabby" unique_id=410757407]
+transform = Transform3D(0.12269757, 0, -0.039143503, 0, 0.036, 0, 0.08276055, 0, 0.058032632, 0.29749998, 0.644, 0.6181)
+mesh = SubResource("SphereMesh_pb5p3")
+
+[node name="CheekStripe4" type="MeshInstance3D" parent="ChubbyTabby" unique_id=575177257]
+transform = Transform3D(0.12269757, 0, -0.039143503, 0, 0.036, 0, 0.08276055, 0, 0.058032632, 0.29749998, 0.592, 0.6181)
+mesh = SubResource("SphereMesh_vlrl6")
+
+[node name="Paw3" type="MeshInstance3D" parent="ChubbyTabby" unique_id=930160956]
+transform = Transform3D(0.3, 0, 0, 0, 0.188, 0, 0, 0, 0.34, 0.29, 0.095, -0.42)
+mesh = SubResource("SphereMesh_s5ptf")
+
+[node name="Paw4" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1322974755]
+transform = Transform3D(0.3, 0, 0, 0, 0.188, 0, 0, 0, 0.34, 0.29, 0.095, 0.45)
+mesh = SubResource("SphereMesh_ribd3")
+
+[node name="Nose" type="MeshInstance3D" parent="ChubbyTabby" unique_id=230786534]
+transform = Transform3D(0.108, 0, 0, 0, 0.082, 0, 0, 0, 0.054, 0, 0.602, 0.811)
+mesh = SubResource("SphereMesh_0kuav")
+
+[node name="ForeheadStripe" type="MeshInstance3D" parent="ChubbyTabby" unique_id=55371874]
+mesh = SubResource("ArrayMesh_qlp5f")
+
+[node name="ForeheadStripe2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=92456413]
+mesh = SubResource("ArrayMesh_ntokb")
+
+[node name="ForeheadStripe3" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1212293251]
+mesh = SubResource("ArrayMesh_m6d16")
+
+[node name="ForeheadStripe4" type="MeshInstance3D" parent="ChubbyTabby" unique_id=585137683]
+mesh = SubResource("ArrayMesh_7v54d")
+
+[node name="TailBand" type="MeshInstance3D" parent="ChubbyTabby" unique_id=91587543]
+transform = Transform3D(-0.051846147, -0.8152251, -0.57681894, 0.8152251, -0.3681662, 0.447059, -0.57681894, -0.447059, 0.6836799, -0.20525001, 0.37150002, -0.72675)
+mesh = SubResource("CylinderMesh_w7ygg")
+
+[node name="TailBand2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1544448569]
+transform = Transform3D(-0.051846266, -0.8152251, -0.57681894, 0.8152251, -0.36816633, 0.44705895, -0.57681894, -0.44705895, 0.68367994, -0.36025, 0.30150002, -0.81175005)
+mesh = SubResource("CylinderMesh_spokd")
+
+[node name="TailJoint" type="MeshInstance3D" parent="ChubbyTabby" unique_id=97163697]
+transform = Transform3D(0.222, 0, 0, 0, 0.222, 0, 0, 0, 0.222, -0.43, 0.27, -0.85)
+mesh = SubResource("SphereMesh_vhf5h")
+
+[node name="TailBand3" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1683529043]
+transform = Transform3D(-0.07038808, -0.8908193, 0.44887254, 0.8908193, -0.25862503, -0.37356946, 0.44887254, 0.37356946, 0.8117631, -0.51524997, 0.24525002, -0.81425)
+mesh = SubResource("CylinderMesh_8qvvo")
+
+[node name="TailBand4" type="MeshInstance3D" parent="ChubbyTabby" unique_id=2070990383]
+transform = Transform3D(-0.07038832, -0.8908194, 0.4488724, 0.8908194, -0.25862503, -0.3735693, 0.4488724, 0.3735693, 0.8117632, -0.67025, 0.20025, -0.74925005)
+mesh = SubResource("CylinderMesh_12ayp")
+
+[node name="TailJoint2" type="MeshInstance3D" parent="ChubbyTabby" unique_id=811036069]
+transform = Transform3D(0.19, 0, 0, 0, 0.19, 0, 0, 0, 0.19, -0.74, 0.18, -0.72)
+mesh = SubResource("SphereMesh_g6joe")
+
+[node name="TailBand5" type="MeshInstance3D" parent="ChubbyTabby" unique_id=788152354]
+transform = Transform3D(0.9174578, -0.2782765, 0.28431195, 0.2782765, -0.061839342, -0.9585083, 0.28431195, 0.9585083, 0.020702839, -0.76475, 0.1745, -0.63475)
+mesh = SubResource("CylinderMesh_73amv")
+
+[node name="TailBand6" type="MeshInstance3D" parent="ChubbyTabby" unique_id=48187408]
+transform = Transform3D(0.9174578, -0.27827653, 0.28431195, 0.27827653, -0.061839223, -0.9585083, 0.28431195, 0.9585083, 0.020702958, -0.80974996, 0.1645, -0.47974998)
+mesh = SubResource("CylinderMesh_8qqkm")
+
+[node name="TailJoint3" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1511315906]
+transform = Transform3D(0.158, 0, 0, 0, 0.158, 0, 0, 0, 0.158, -0.83, 0.16, -0.41)
+mesh = SubResource("SphereMesh_x3oty")
+
+[node name="TailBand7" type="MeshInstance3D" parent="ChubbyTabby" unique_id=1390850469]
+transform = Transform3D(0.82876706, 0.41380298, -0.37671235, -0.41380298, 0, -0.9103664, -0.37671235, 0.9103664, 0.17123294, -0.8025, 0.16, -0.3495)
+mesh = SubResource("CylinderMesh_nbmj4")
+
+[node name="TailBand8" type="MeshInstance3D" parent="ChubbyTabby" unique_id=475529683]
+transform = Transform3D(0.8287674, 0.41380262, -0.3767121, -0.41380262, -1.1920929e-07, -0.91036665, -0.3767121, 0.91036665, 0.17123252, -0.7525, 0.16, -0.2395)
+mesh = SubResource("CylinderMesh_tdhti")
+
+[node name="TailJoint4" type="MeshInstance3D" parent="ChubbyTabby" unique_id=218106896]
+transform = Transform3D(0.126, 0, 0, 0, 0.126, 0, 0, 0, 0.126, -0.73, 0.16, -0.19)
+mesh = SubResource("SphereMesh_ps1mw")
+
+[node name="SlimTabby" type="Node3D" parent="." unique_id=1255310895]
+transform = Transform3D(0.66913056, 0, -0.74314487, 0, 1, 0, 0.74314487, 0, 0.66913056, 5.05, 0, 16.1)
+
+[node name="Coat" type="MeshInstance3D" parent="SlimTabby" unique_id=2022732388]
+transform = Transform3D(0.7, 0, 0, 0, 0.62, 0, 0, 0, 1.3, 0, 0.63, -0.13)
+mesh = SubResource("SphereMesh_1gcfw")
+
+[node name="TabbyStripe" type="MeshInstance3D" parent="SlimTabby" unique_id=140426183]
+mesh = SubResource("ArrayMesh_g0dfk")
+
+[node name="TabbyStripe2" type="MeshInstance3D" parent="SlimTabby" unique_id=471430962]
+mesh = SubResource("ArrayMesh_t38rr")
+
+[node name="TabbyStripe3" type="MeshInstance3D" parent="SlimTabby" unique_id=62293466]
+mesh = SubResource("ArrayMesh_awu27")
+
+[node name="TabbyStripe4" type="MeshInstance3D" parent="SlimTabby" unique_id=1712725789]
+mesh = SubResource("ArrayMesh_y3gqe")
+
+[node name="TabbyStripe5" type="MeshInstance3D" parent="SlimTabby" unique_id=1285866762]
+mesh = SubResource("ArrayMesh_bn6i6")
+
+[node name="TabbyStripe6" type="MeshInstance3D" parent="SlimTabby" unique_id=1078572558]
+mesh = SubResource("ArrayMesh_mm1fw")
+
+[node name="Head" type="MeshInstance3D" parent="SlimTabby" unique_id=1671411078]
+transform = Transform3D(0.58, 0, 0, 0, 0.51, 0, 0, 0, 0.54, 0, 0.91, 0.42)
+mesh = SubResource("SphereMesh_4aeht")
+
+[node name="Bib" type="MeshInstance3D" parent="SlimTabby" unique_id=839279084]
+transform = Transform3D(0.52, 0, 0, 0, 0.56, 0, 0, 0, 0.44, 0, 0.59, 0.4)
+mesh = SubResource("SphereMesh_t4nlv")
+
+[node name="Ear" type="MeshInstance3D" parent="SlimTabby" unique_id=1006382659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1769, 1.08595, 0.385)
+mesh = SubResource("ArrayMesh_2tjxi")
+
+[node name="InnerEar" type="MeshInstance3D" parent="SlimTabby" unique_id=1238654046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1769, 1.08595, 0.385)
+mesh = SubResource("ArrayMesh_5koux")
+
+[node name="Eye" type="MeshInstance3D" parent="SlimTabby" unique_id=1930240145]
+transform = Transform3D(0.174, 0, 0, 0, 0.116, 0, 0, 0, 0.048, -0.15079999, 0.948, 0.6441)
+mesh = SubResource("SphereMesh_o0e5c")
+
+[node name="Pupil" type="MeshInstance3D" parent="SlimTabby" unique_id=912404780]
+transform = Transform3D(0.036, 0, 0, 0, 0.1, 0, 0, 0, 0.022, -0.15079999, 0.948, 0.66510004)
+mesh = SubResource("SphereMesh_p8bw8")
+
+[node name="Cheek" type="MeshInstance3D" parent="SlimTabby" unique_id=288095767]
+transform = Transform3D(0.242, 0, 0, 0, 0.144, 0, 0, 0, 0.136, -0.0725, 0.829, 0.6711)
+mesh = SubResource("SphereMesh_ouh8m")
+
+[node name="CheekStripe" type="MeshInstance3D" parent="SlimTabby" unique_id=1085460949]
+transform = Transform3D(0.12269757, 0, 0.039143503, 0, 0.036, 0, -0.08276055, 0, 0.058032632, -0.24649999, 0.90400004, 0.5577)
+mesh = SubResource("SphereMesh_yyfxb")
+
+[node name="CheekStripe2" type="MeshInstance3D" parent="SlimTabby" unique_id=1683739508]
+transform = Transform3D(0.12269757, 0, 0.039143503, 0, 0.036, 0, -0.08276055, 0, 0.058032632, -0.24649999, 0.852, 0.5577)
+mesh = SubResource("SphereMesh_8wta3")
+
+[node name="Leg" type="MeshInstance3D" parent="SlimTabby" unique_id=1888539559]
+transform = Transform3D(0.184, 0, 0, 0, 0.56, 0, 0, 0, 0.208, -0.21, 0.28, -0.5)
+mesh = SubResource("SphereMesh_dgpg5")
+
+[node name="Paw" type="MeshInstance3D" parent="SlimTabby" unique_id=1907591558]
+transform = Transform3D(0.206, 0, 0, 0, 0.188, 0, 0, 0, 0.34, -0.21, 0.095, -0.42)
+mesh = SubResource("SphereMesh_imhiu")
+
+[node name="Leg2" type="MeshInstance3D" parent="SlimTabby" unique_id=943230461]
+transform = Transform3D(0.184, 0, 0, 0, 0.56, 0, 0, 0, 0.208, -0.21, 0.28, 0.37)
+mesh = SubResource("SphereMesh_7n8pt")
+
+[node name="Paw2" type="MeshInstance3D" parent="SlimTabby" unique_id=670165164]
+transform = Transform3D(0.206, 0, 0, 0, 0.188, 0, 0, 0, 0.34, -0.21, 0.095, 0.45)
+mesh = SubResource("SphereMesh_dfc1o")
+
+[node name="Ear2" type="MeshInstance3D" parent="SlimTabby" unique_id=1792858871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1769, 1.08595, 0.385)
+mesh = SubResource("ArrayMesh_bqdx6")
+
+[node name="InnerEar2" type="MeshInstance3D" parent="SlimTabby" unique_id=1876456953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1769, 1.08595, 0.385)
+mesh = SubResource("ArrayMesh_ye8tb")
+
+[node name="Eye2" type="MeshInstance3D" parent="SlimTabby" unique_id=2076378890]
+transform = Transform3D(0.174, 0, 0, 0, 0.116, 0, 0, 0, 0.048, 0.15079999, 0.948, 0.6441)
+mesh = SubResource("SphereMesh_3vhyg")
+
+[node name="Pupil2" type="MeshInstance3D" parent="SlimTabby" unique_id=54510531]
+transform = Transform3D(0.036, 0, 0, 0, 0.1, 0, 0, 0, 0.022, 0.15079999, 0.948, 0.66510004)
+mesh = SubResource("SphereMesh_3tqva")
+
+[node name="Cheek2" type="MeshInstance3D" parent="SlimTabby" unique_id=1460898298]
+transform = Transform3D(0.242, 0, 0, 0, 0.144, 0, 0, 0, 0.136, 0.0725, 0.829, 0.6711)
+mesh = SubResource("SphereMesh_xsuch")
+
+[node name="CheekStripe3" type="MeshInstance3D" parent="SlimTabby" unique_id=136216509]
+transform = Transform3D(0.12269757, 0, -0.039143503, 0, 0.036, 0, 0.08276055, 0, 0.058032632, 0.24649999, 0.90400004, 0.5577)
+mesh = SubResource("SphereMesh_duhi8")
+
+[node name="CheekStripe4" type="MeshInstance3D" parent="SlimTabby" unique_id=1916075241]
+transform = Transform3D(0.12269757, 0, -0.039143503, 0, 0.036, 0, 0.08276055, 0, 0.058032632, 0.24649999, 0.852, 0.5577)
+mesh = SubResource("SphereMesh_a8q14")
+
+[node name="Leg3" type="MeshInstance3D" parent="SlimTabby" unique_id=1781590973]
+transform = Transform3D(0.184, 0, 0, 0, 0.56, 0, 0, 0, 0.208, 0.21, 0.28, -0.5)
+mesh = SubResource("SphereMesh_lay2r")
+
+[node name="Paw3" type="MeshInstance3D" parent="SlimTabby" unique_id=1211199271]
+transform = Transform3D(0.206, 0, 0, 0, 0.188, 0, 0, 0, 0.34, 0.21, 0.095, -0.42)
+mesh = SubResource("SphereMesh_4sx8j")
+
+[node name="Leg4" type="MeshInstance3D" parent="SlimTabby" unique_id=695854604]
+transform = Transform3D(0.184, 0, 0, 0, 0.56, 0, 0, 0, 0.208, 0.21, 0.28, 0.37)
+mesh = SubResource("SphereMesh_vcugd")
+
+[node name="Paw4" type="MeshInstance3D" parent="SlimTabby" unique_id=690160152]
+transform = Transform3D(0.206, 0, 0, 0, 0.188, 0, 0, 0, 0.34, 0.21, 0.095, 0.45)
+mesh = SubResource("SphereMesh_n5ykq")
+
+[node name="Nose" type="MeshInstance3D" parent="SlimTabby" unique_id=1639069983]
+transform = Transform3D(0.108, 0, 0, 0, 0.082, 0, 0, 0, 0.054, 0, 0.86200005, 0.731)
+mesh = SubResource("SphereMesh_jl4nk")
+
+[node name="ForeheadStripe" type="MeshInstance3D" parent="SlimTabby" unique_id=2027013454]
+mesh = SubResource("ArrayMesh_pqyuc")
+
+[node name="ForeheadStripe2" type="MeshInstance3D" parent="SlimTabby" unique_id=1299527115]
+mesh = SubResource("ArrayMesh_4xere")
+
+[node name="ForeheadStripe3" type="MeshInstance3D" parent="SlimTabby" unique_id=441964478]
+mesh = SubResource("ArrayMesh_u64rs")
+
+[node name="ForeheadStripe4" type="MeshInstance3D" parent="SlimTabby" unique_id=983069566]
+mesh = SubResource("ArrayMesh_6hrj6")
+
+[node name="TailBand" type="MeshInstance3D" parent="SlimTabby" unique_id=704510662]
+transform = Transform3D(0.99084616, 0.12700015, 0.04576911, -0.12700015, 0.76200056, 0.6350008, 0.04576911, -0.6350008, 0.7711544, 0.011, 0.726, -0.765)
+mesh = SubResource("CylinderMesh_x4omn")
+
+[node name="TailBand2" type="MeshInstance3D" parent="SlimTabby" unique_id=138634390]
+transform = Transform3D(0.99084616, 0.12700012, 0.045769103, -0.12700012, 0.76200056, 0.6350009, 0.045769103, -0.6350009, 0.7711544, 0.031, 0.84599996, -0.865)
+mesh = SubResource("CylinderMesh_lhajp")
+
+[node name="TailJoint" type="MeshInstance3D" parent="SlimTabby" unique_id=550666071]
+transform = Transform3D(0.222, 0, 0, 0, 0.222, 0, 0, 0, 0.222, 0.04, 0.9, -0.91)
+mesh = SubResource("SphereMesh_777gt")
+
+[node name="TailBand3" type="MeshInstance3D" parent="SlimTabby" unique_id=155025260]
+transform = Transform3D(0.9730596, 0.22663349, 0.04233486, -0.22663349, 0.9065335, 0.3561381, 0.04233486, -0.3561381, 0.9334738, 0.05925, 0.97699994, -0.94025004)
+mesh = SubResource("CylinderMesh_naop3")
+
+[node name="TailBand4" type="MeshInstance3D" parent="SlimTabby" unique_id=1395810041]
+transform = Transform3D(0.97305965, 0.2266333, 0.042334802, -0.2266333, 0.90653354, 0.35613796, 0.042334802, -0.35613796, 0.9334739, 0.09425, 1.1169999, -0.99525)
+mesh = SubResource("CylinderMesh_svhcw")
+
+[node name="TailJoint2" type="MeshInstance3D" parent="SlimTabby" unique_id=1327430104]
+transform = Transform3D(0.19, 0, 0, 0, 0.19, 0, 0, 0, 0.19, 0.11, 1.18, -1.02)
+mesh = SubResource("SphereMesh_6b30e")
+
+[node name="TailBand5" type="MeshInstance3D" parent="SlimTabby" unique_id=1417370212]
+transform = Transform3D(0.9654237, 0.2576735, -0.03951578, -0.2576735, 0.9202628, -0.29448384, -0.03951578, 0.29448384, 0.9548391, 0.12924999, 1.24875, -0.998)
+mesh = SubResource("CylinderMesh_jjgxs")
+
+[node name="TailBand6" type="MeshInstance3D" parent="SlimTabby" unique_id=1029937542]
+transform = Transform3D(0.9654236, 0.25767374, -0.039515883, -0.25767374, 0.9202626, -0.2944843, -0.039515883, 0.2944843, 0.954839, 0.16425, 1.37375, -0.958)
+mesh = SubResource("CylinderMesh_du5b3")
+
+[node name="TailJoint3" type="MeshInstance3D" parent="SlimTabby" unique_id=552187798]
+transform = Transform3D(0.158, 0, 0, 0, 0.158, 0, 0, 0, 0.158, 0.18, 1.43, -0.94)
+mesh = SubResource("SphereMesh_v2b5j")
+
+[node name="TailBand7" type="MeshInstance3D" parent="SlimTabby" unique_id=188993223]
+transform = Transform3D(0.9191748, 0.34783268, -0.1847433, -0.34783268, 0.49690437, -0.7950462, -0.1847433, 0.7950462, 0.5777296, 0.19925001, 1.4575, -0.896)
+mesh = SubResource("CylinderMesh_nv6k8")
+
+[node name="TailBand8" type="MeshInstance3D" parent="SlimTabby" unique_id=520945568]
+transform = Transform3D(0.91917473, 0.34783274, -0.18474355, -0.34783274, 0.49690354, -0.79504675, -0.18474355, 0.79504675, 0.57772875, 0.23425001, 1.5074999, -0.816)
+mesh = SubResource("CylinderMesh_kxwu2")
+
+[node name="TailJoint4" type="MeshInstance3D" parent="SlimTabby" unique_id=1875923167]
+transform = Transform3D(0.126, 0, 0, 0, 0.126, 0, 0, 0, 0.126, 0.25, 1.53, -0.78)
+mesh = SubResource("SphereMesh_tgfrs")

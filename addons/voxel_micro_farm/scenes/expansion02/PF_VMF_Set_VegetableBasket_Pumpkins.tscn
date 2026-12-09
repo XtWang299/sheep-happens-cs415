@@ -1,0 +1,143 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/19f7b6048507b694c9477a8184d5e554_n6680430688767193197.res" id="1_7iec4"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/ac29e89b66ccea54e8c4eeaffe68bc36_2100000.tres" id="2_ppper"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/19f7b6048507b694c9477a8184d5e554_5634239860174386659.res" id="3_8wp2c"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/19f7b6048507b694c9477a8184d5e554_4570395337230189366.res" id="4_hc2w7"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/19f7b6048507b694c9477a8184d5e554_n3520055693976679115.res" id="5_hkpxu"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/19f7b6048507b694c9477a8184d5e554_7944145009964156164.res" id="6_p8n26"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/19f7b6048507b694c9477a8184d5e554_n3285899127975144107.res" id="7_rbtkj"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/19f7b6048507b694c9477a8184d5e554_n5041471485602573896.res" id="8_j3m4r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_87hjc"]
+size = Vector3(0.94, 0.56, 0.38)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3lwnp"]
+size = Vector3(0.79639995, 0.48, 0.059)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p7it3"]
+size = Vector3(0.90999997, 0.53, 0.34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gesv5"]
+size = Vector3(0.33600003, 0.33600003, 0.264)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1qdgn"]
+size = Vector3(0.11400001, 0.072000004, 0.156)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n5513"]
+size = Vector3(0.42, 0.42, 0.32999998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kertn"]
+size = Vector3(0.1425, 0.089999996, 0.195)
+
+[node name="PF_VMF_Set_VegetableBasket_Pumpkins" type="Node3D" unique_id=2025664823]
+
+[node name="SM_VMF_Set_VegetableBasket_Pumpkins" type="Node3D" parent="." unique_id=629075905]
+
+[node name="SM_VMF_Set_VegetableBasket_Pumpkins" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins" unique_id=895375947]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="Filled_SM_VMF_Prop_VegetableBasket" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins" unique_id=110898986]
+
+[node name="Filled_SM_VMF_Prop_VegetableBasket_CornerPosts" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket" unique_id=1378385447]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket/Filled_SM_VMF_Prop_VegetableBasket_CornerPosts" unique_id=2064168679]
+mesh = ExtResource("1_7iec4")
+surface_material_override/0 = ExtResource("2_ppper")
+
+[node name="@StaticBody3D@649" type="StaticBody3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket/Filled_SM_VMF_Prop_VegetableBasket_CornerPosts" unique_id=1870267914]
+collision_mask = 0
+
+[node name="@CollisionShape3D@648" type="CollisionShape3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket/Filled_SM_VMF_Prop_VegetableBasket_CornerPosts/@StaticBody3D@649" unique_id=209942019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.19)
+shape = SubResource("BoxShape3D_87hjc")
+
+[node name="Filled_SM_VMF_Prop_VegetableBasket_Floor" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket" unique_id=1329307876]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket/Filled_SM_VMF_Prop_VegetableBasket_Floor" unique_id=419931586]
+mesh = ExtResource("3_8wp2c")
+surface_material_override/0 = ExtResource("2_ppper")
+
+[node name="@StaticBody3D@651" type="StaticBody3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket/Filled_SM_VMF_Prop_VegetableBasket_Floor" unique_id=1352471603]
+collision_mask = 0
+
+[node name="@CollisionShape3D@650" type="CollisionShape3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket/Filled_SM_VMF_Prop_VegetableBasket_Floor/@StaticBody3D@651" unique_id=247450974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0295)
+shape = SubResource("BoxShape3D_3lwnp")
+
+[node name="Filled_SM_VMF_Prop_VegetableBasket_SlatsAndHandholds" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket" unique_id=673000991]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket/Filled_SM_VMF_Prop_VegetableBasket_SlatsAndHandholds" unique_id=2104498561]
+mesh = ExtResource("4_hc2w7")
+surface_material_override/0 = ExtResource("2_ppper")
+
+[node name="@StaticBody3D@653" type="StaticBody3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket/Filled_SM_VMF_Prop_VegetableBasket_SlatsAndHandholds" unique_id=1711613661]
+collision_mask = 0
+
+[node name="@CollisionShape3D@652" type="CollisionShape3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket/Filled_SM_VMF_Prop_VegetableBasket_SlatsAndHandholds/@StaticBody3D@653" unique_id=566637193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.2)
+shape = SubResource("BoxShape3D_p7it3")
+
+[node name="Filled_SM_VMF_Prop_VegetableBasket_Socket_Contents" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/Filled_SM_VMF_Prop_VegetableBasket" unique_id=1110301223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.049999997)
+
+[node name="SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins" unique_id=1866221712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.049999997)
+
+[node name="SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_1" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents" unique_id=316902872]
+transform = Transform3D(0.96891236, 0.24740407, 0, -0.24740407, 0.96891236, 0, 0, 0, 1, -0.22, -0.01, 0)
+
+[node name="SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin1_HarvestFruit" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_1" unique_id=1319265206]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_1/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin1_HarvestFruit" unique_id=429387520]
+mesh = ExtResource("5_hkpxu")
+surface_material_override/0 = ExtResource("2_ppper")
+
+[node name="@StaticBody3D@655" type="StaticBody3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_1/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin1_HarvestFruit" unique_id=558260719]
+collision_mask = 0
+
+[node name="@CollisionShape3D@654" type="CollisionShape3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_1/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin1_HarvestFruit/@StaticBody3D@655" unique_id=1774926052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.132)
+shape = SubResource("BoxShape3D_gesv5")
+
+[node name="SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin1_HarvestStem" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_1" unique_id=2076093353]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_1/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin1_HarvestStem" unique_id=170273106]
+mesh = ExtResource("6_p8n26")
+surface_material_override/0 = ExtResource("2_ppper")
+
+[node name="@StaticBody3D@657" type="StaticBody3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_1/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin1_HarvestStem" unique_id=106354258]
+collision_mask = 0
+
+[node name="@CollisionShape3D@656" type="CollisionShape3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_1/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin1_HarvestStem/@StaticBody3D@657" unique_id=1042362181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015000001, 0, 0.306)
+shape = SubResource("BoxShape3D_1qdgn")
+
+[node name="SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_2" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents" unique_id=48265781]
+transform = Transform3D(0.96891236, -0.24740407, 0, 0.24740407, 0.96891236, 0, 0, 0, 1, 0.17999999, 0, 0)
+
+[node name="SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin2_HarvestFruit" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_2" unique_id=105460691]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_2/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin2_HarvestFruit" unique_id=1974682687]
+mesh = ExtResource("7_rbtkj")
+surface_material_override/0 = ExtResource("2_ppper")
+
+[node name="@StaticBody3D@659" type="StaticBody3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_2/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin2_HarvestFruit" unique_id=1937823816]
+collision_mask = 0
+
+[node name="@CollisionShape3D@658" type="CollisionShape3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_2/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin2_HarvestFruit/@StaticBody3D@659" unique_id=2067715363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.16499999)
+shape = SubResource("BoxShape3D_n5513")
+
+[node name="SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin2_HarvestStem" type="Node3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_2" unique_id=523051548]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_2/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin2_HarvestStem" unique_id=682500330]
+mesh = ExtResource("8_j3m4r")
+surface_material_override/0 = ExtResource("2_ppper")
+
+[node name="@StaticBody3D@661" type="StaticBody3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_2/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin2_HarvestStem" unique_id=2146899264]
+collision_mask = 0
+
+[node name="@CollisionShape3D@660" type="CollisionShape3D" parent="SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents/SM_VMF_Set_VegetableBasket_Pumpkins_Socket_Contents_Pumpkin_2/SM_VMF_Set_VegetableBasket_Pumpkins_Pumpkin2_HarvestStem/@StaticBody3D@661" unique_id=1877974680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018749999, 0, 0.3825)
+shape = SubResource("BoxShape3D_kertn")

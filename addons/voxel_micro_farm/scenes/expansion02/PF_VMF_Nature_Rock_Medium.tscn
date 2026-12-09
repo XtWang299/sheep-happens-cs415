@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/c5279706c2130e846bb4ff28a5e60b8a_n2651666392895140899.res" id="1_ubtxi"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/1cc434990bb271341a02bc736752c886_2100000.tres" id="2_fscr2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wnh6f"]
+size = Vector3(0.56, 0.48, 0.48)
+
+[node name="PF_VMF_Nature_Rock_Medium" type="Node3D" unique_id=1484653164]
+
+[node name="SM_VMF_Nature_Rock_Medium" type="Node3D" parent="." unique_id=974287831]
+
+[node name="SM_VMF_Nature_Rock_Medium" type="Node3D" parent="SM_VMF_Nature_Rock_Medium" unique_id=1313576872]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Nature_Rock_Medium_Stone" type="Node3D" parent="SM_VMF_Nature_Rock_Medium/SM_VMF_Nature_Rock_Medium" unique_id=1301117921]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Nature_Rock_Medium/SM_VMF_Nature_Rock_Medium/SM_VMF_Nature_Rock_Medium_Stone" unique_id=620534221]
+mesh = ExtResource("1_ubtxi")
+surface_material_override/0 = ExtResource("2_fscr2")
+
+[node name="@StaticBody3D@463" type="StaticBody3D" parent="SM_VMF_Nature_Rock_Medium/SM_VMF_Nature_Rock_Medium/SM_VMF_Nature_Rock_Medium_Stone" unique_id=234140589]
+collision_mask = 0
+
+[node name="@CollisionShape3D@462" type="CollisionShape3D" parent="SM_VMF_Nature_Rock_Medium/SM_VMF_Nature_Rock_Medium/SM_VMF_Nature_Rock_Medium_Stone/@StaticBody3D@463" unique_id=612006548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04, 0, 0.24)
+shape = SubResource("BoxShape3D_wnh6f")

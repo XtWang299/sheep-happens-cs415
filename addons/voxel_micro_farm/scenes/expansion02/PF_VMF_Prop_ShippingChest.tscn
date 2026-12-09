@@ -1,0 +1,66 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/voxel_micro_farm/scripts/vmf_expansion02_motion.gd" id="1_m3pwm"]
+[ext_resource type="AudioStream" path="res://addons/voxel_micro_farm/audio/expansion01/SFX_VMF_GateOpen_Soft.wav" id="2_aqikr"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/65fe79758ad09dc4e885a8be52e5f500_n153936747245506954.res" id="3_b5vll"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/84d7bf69e570b614189fd664f1d141ea_2100000.tres" id="4_33gd4"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/65fe79758ad09dc4e885a8be52e5f500_7246305738328504006.res" id="5_qchbf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5hbs3"]
+size = Vector3(0.79999995, 0.59999996, 0.14)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h1rbn"]
+size = Vector3(0.79999995, 0.56, 0.48)
+
+[node name="PF_VMF_Prop_ShippingChest" type="Node3D" unique_id=1183173353]
+script = ExtResource("1_m3pwm")
+tracks = Array[Dictionary]([{
+"angle": 75.0,
+"axis": Vector3(-1, 0, 0),
+"offset": Vector3(0, 0, 0),
+"path": "SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest/Pivot_Lid",
+"scale": Vector3(1, 1, 1)
+}])
+label = "PF_VMF_Prop_ShippingChest"
+kind = "shipping"
+sound_open = ExtResource("2_aqikr")
+sound_close = ExtResource("2_aqikr")
+
+[node name="SM_VMF_Prop_ShippingChest" type="Node3D" parent="." unique_id=101157832]
+
+[node name="SM_VMF_Prop_ShippingChest" type="Node3D" parent="SM_VMF_Prop_ShippingChest" unique_id=2021449173]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="Pivot_Lid" type="Node3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest" unique_id=360370238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26999998, 0.48)
+
+[node name="Lid_Geo" type="Node3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest/Pivot_Lid" unique_id=1761079331]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest/Pivot_Lid/Lid_Geo" unique_id=418180935]
+mesh = ExtResource("3_b5vll")
+surface_material_override/0 = ExtResource("4_33gd4")
+
+[node name="@StaticBody3D@719" type="StaticBody3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest/Pivot_Lid/Lid_Geo" unique_id=449908322]
+collision_layer = 2
+collision_mask = 0
+
+[node name="@CollisionShape3D@718" type="CollisionShape3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest/Pivot_Lid/Lid_Geo/@StaticBody3D@719" unique_id=1687882193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.28, 0.01)
+shape = SubResource("BoxShape3D_5hbs3")
+
+[node name="SM_VMF_Prop_ShippingChest_Body" type="Node3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest" unique_id=1869609056]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest_Body" unique_id=2077383422]
+mesh = ExtResource("5_qchbf")
+surface_material_override/0 = ExtResource("4_33gd4")
+
+[node name="@StaticBody3D@721" type="StaticBody3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest_Body" unique_id=1694748078]
+collision_layer = 2
+collision_mask = 0
+
+[node name="@CollisionShape3D@720" type="CollisionShape3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest_Body/@StaticBody3D@721" unique_id=2094294441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.24)
+shape = SubResource("BoxShape3D_h1rbn")
+
+[node name="Socket_Deposit" type="Node3D" parent="SM_VMF_Prop_ShippingChest/SM_VMF_Prop_ShippingChest" unique_id=1911573922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.45999998)

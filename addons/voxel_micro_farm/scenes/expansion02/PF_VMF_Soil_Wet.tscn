@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/d94879050aea3d645b4a84d11c0bf995_n1497442939522024602.res" id="1_t06e6"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/84d7bf69e570b614189fd664f1d141ea_2100000.tres" id="2_4f877"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4w18v"]
+size = Vector3(1, 1, 0.32)
+
+[node name="PF_VMF_Soil_Wet" type="Node3D" unique_id=2055727340]
+
+[node name="SM_VMF_Soil_Wet" type="Node3D" parent="." unique_id=943497480]
+
+[node name="SM_VMF_Soil_Wet" type="Node3D" parent="SM_VMF_Soil_Wet" unique_id=1882494865]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Soil_Wet_Geo" type="Node3D" parent="SM_VMF_Soil_Wet/SM_VMF_Soil_Wet" unique_id=2019701148]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Soil_Wet/SM_VMF_Soil_Wet/SM_VMF_Soil_Wet_Geo" unique_id=2058815046]
+mesh = ExtResource("1_t06e6")
+surface_material_override/0 = ExtResource("2_4f877")
+
+[node name="@StaticBody3D@729" type="StaticBody3D" parent="SM_VMF_Soil_Wet/SM_VMF_Soil_Wet/SM_VMF_Soil_Wet_Geo" unique_id=576042005]
+collision_mask = 0
+
+[node name="@CollisionShape3D@728" type="CollisionShape3D" parent="SM_VMF_Soil_Wet/SM_VMF_Soil_Wet/SM_VMF_Soil_Wet_Geo/@StaticBody3D@729" unique_id=1896745895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.08)
+shape = SubResource("BoxShape3D_4w18v")
+
+[node name="Socket_Plant_Surface_002" type="Node3D" parent="SM_VMF_Soil_Wet/SM_VMF_Soil_Wet" unique_id=2075191099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.08)

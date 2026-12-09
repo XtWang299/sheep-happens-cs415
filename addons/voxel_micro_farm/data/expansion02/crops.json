@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Carrot",
+    "harvest": "PF_VMF_Harvest_Carrot",
+    "stages": [
+      "PF_VMF_Crop_Carrot_Seedling",
+      "PF_VMF_Crop_Carrot_Growing",
+      "PF_VMF_Crop_Carrot_Mature"
+    ],
+    "seconds": 15.0,
+    "count": 6,
+    "value": 4
+  },
+  {
+    "name": "Daikon",
+    "harvest": "PF_VMF_Harvest_Daikon",
+    "stages": [
+      "PF_VMF_Crop_Daikon_Seedling",
+      "PF_VMF_Crop_Daikon_Growing",
+      "PF_VMF_Crop_Daikon_Mature"
+    ],
+    "seconds": 18.0,
+    "count": 6,
+    "value": 6
+  },
+  {
+    "name": "Corn",
+    "harvest": "PF_VMF_Harvest_Corn",
+    "stages": [
+      "PF_VMF_Crop_Corn_Seedling",
+      "PF_VMF_Crop_Corn_Growing",
+      "PF_VMF_Crop_Corn_Mature"
+    ],
+    "seconds": 21.0,
+    "count": 6,
+    "value": 8
+  },
+  {
+    "name": "Tomato",
+    "harvest": "PF_VMF_Harvest_Tomato",
+    "stages": [
+      "PF_VMF_Crop_Tomato_Seedling",
+      "PF_VMF_Crop_Tomato_Growing",
+      "PF_VMF_Crop_Tomato_Mature"
+    ],
+    "seconds": 24.0,
+    "count": 6,
+    "value": 10
+  },
+  {
+    "name": "Pumpkin",
+    "harvest": "PF_VMF_Crop_Pumpkin_Harvest",
+    "stages": [
+      "PF_VMF_Crop_Pumpkin_Seedling",
+      "PF_VMF_Crop_Pumpkin_Growing",
+      "PF_VMF_Crop_Pumpkin_Mature"
+    ],
+    "seconds": 20.0,
+    "count": 1,
+    "value": 15
+  },
+  {
+    "name": "Wheat",
+    "harvest": "PF_VMF_Crop_Wheat_Harvest",
+    "stages": [
+      "PF_VMF_Crop_Wheat_Seedling",
+      "PF_VMF_Crop_Wheat_Growing",
+      "PF_VMF_Crop_Wheat_Mature"
+    ],
+    "seconds": 22.0,
+    "count": 1,
+    "value": 17
+  },
+  {
+    "name": "Potato",
+    "harvest": "PF_VMF_Crop_Potato_Harvest",
+    "stages": [
+      "PF_VMF_Crop_Potato_Seedling",
+      "PF_VMF_Crop_Potato_Growing",
+      "PF_VMF_Crop_Potato_Mature"
+    ],
+    "seconds": 24.0,
+    "count": 1,
+    "value": 19
+  }
+]

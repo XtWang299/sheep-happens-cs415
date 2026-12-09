@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/e454c6fa4a2c6344cbf79002a860f7b3_n5099929611731157417.res" id="1_1x4q8"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/84d7bf69e570b614189fd664f1d141ea_2100000.tres" id="2_3ujih"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_obme6"]
+size = Vector3(1, 1, 0.24)
+
+[node name="PF_VMF_Ground_Grass" type="Node3D" unique_id=709597256]
+
+[node name="SM_VMF_Ground_Grass" type="Node3D" parent="." unique_id=1959355951]
+
+[node name="SM_VMF_Ground_Grass" type="Node3D" parent="SM_VMF_Ground_Grass" unique_id=2017872114]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Ground_Grass_Geo" type="Node3D" parent="SM_VMF_Ground_Grass/SM_VMF_Ground_Grass" unique_id=1601452467]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Ground_Grass/SM_VMF_Ground_Grass/SM_VMF_Ground_Grass_Geo" unique_id=224591755]
+mesh = ExtResource("1_1x4q8")
+surface_material_override/0 = ExtResource("2_3ujih")
+
+[node name="@StaticBody3D@723" type="StaticBody3D" parent="SM_VMF_Ground_Grass/SM_VMF_Ground_Grass/SM_VMF_Ground_Grass_Geo" unique_id=1386233088]
+collision_mask = 0
+
+[node name="@CollisionShape3D@722" type="CollisionShape3D" parent="SM_VMF_Ground_Grass/SM_VMF_Ground_Grass/SM_VMF_Ground_Grass_Geo/@StaticBody3D@723" unique_id=834453852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.12)
+shape = SubResource("BoxShape3D_obme6")

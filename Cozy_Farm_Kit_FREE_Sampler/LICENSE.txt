@@ -1,0 +1,25 @@
+Cozy Farm Kit - License
+Version 1.1
+
+You bought (or downloaded) a licence to use these assets. In plain words:
+
+YOU MAY
+  - use the assets in any number of games and other interactive or rendered projects,
+    commercial or non-commercial, with no royalties and no extra fees;
+  - modify, recolour, re-export and combine the assets to fit your project;
+  - show the assets in trailers, screenshots, streams and other promotion of your project.
+
+YOU MAY NOT
+  - resell, redistribute, share or sub-license the assets themselves (original or modified),
+    whether on their own or as part of another asset pack, kit, template or collection;
+  - offer the assets for download in a form where they can be extracted as stand-alone
+    assets as the main point of the product (for example a model library or a mod pack
+    that is essentially this kit);
+  - claim that you created the assets.
+
+Shipping the assets inside a compiled game or app is of course fine.
+
+CREDIT
+  Appreciated but not required: "Cozy Farm Kit by asolodilov (asolodilov.itch.io)".
+
+The assets are provided "as is", without warranty of any kind.

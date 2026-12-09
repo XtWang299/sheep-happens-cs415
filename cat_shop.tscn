@@ -1,0 +1,340 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://cat_shop.gd" id="1_q72ic"]
+[ext_resource type="Script" path="res://cat_shop_offer.gd" id="2_7tx1l"]
+
+[ext_resource type="PackedScene" path="res://waffle-clean-paws-godot.tscn" id="3_meshy_waffle"]
+
+[sub_resource type="Resource" id="Resource_1m4kg"]
+script = ExtResource("2_7tx1l")
+id = &"jump_2"
+display_name = "Jump Height"
+description = "1.2 → 1.5 units"
+cost = 1
+tier = 1
+
+[sub_resource type="Resource" id="Resource_xlpbw"]
+script = ExtResource("2_7tx1l")
+id = &"jump_3"
+display_name = "Jump Height"
+description = "Reach 2.0 units"
+cost = 1
+tier = 2
+prerequisite = &"jump_2"
+
+[sub_resource type="Resource" id="Resource_lv315"]
+script = ExtResource("2_7tx1l")
+id = &"dye_1"
+display_name = "Yellow Dye Ring"
+description = "Pale yellow sheep earn 2 bones."
+cost = 1
+effect = 1
+tier = 1
+
+[sub_resource type="Resource" id="Resource_6tcr1"]
+script = ExtResource("2_7tx1l")
+id = &"dye_2"
+display_name = "Orange Dye Ring"
+description = "Pale orange sheep earn 5 bones."
+cost = 1
+effect = 1
+tier = 2
+prerequisite = &"dye_1"
+
+[sub_resource type="Resource" id="Resource_er4td"]
+script = ExtResource("2_7tx1l")
+id = &"dye_3"
+display_name = "Red Dye Ring"
+description = "Pale red sheep earn 10 bones."
+cost = 1
+effect = 1
+tier = 3
+prerequisite = &"dye_2"
+
+[sub_resource type="Resource" id="Resource_y7sqy"]
+script = ExtResource("2_7tx1l")
+id = &"flock_10"
+display_name = "Flock Size"
+description = "Raise the limit to 10 sheep."
+cost = 1
+effect = 2
+tier = 1
+
+[sub_resource type="Resource" id="Resource_eu1tc"]
+script = ExtResource("2_7tx1l")
+id = &"flock_15"
+display_name = "Flock Size"
+description = "Raise the limit to 15 sheep."
+cost = 1
+effect = 2
+tier = 2
+prerequisite = &"flock_10"
+
+[sub_resource type="Resource" id="Resource_ufych"]
+script = ExtResource("2_7tx1l")
+id = &"flock_20"
+display_name = "Flock Size"
+description = "Raise the limit to 20 sheep."
+cost = 1
+effect = 2
+tier = 3
+prerequisite = &"flock_15"
+
+[sub_resource type="Resource" id="Resource_36uol"]
+script = ExtResource("2_7tx1l")
+id = &"tie"
+display_name = "Necktie"
+description = "A cherry-red tie."
+kind = 1
+cost = 1
+effect = 3
+
+[sub_resource type="Resource" id="Resource_pxgfn"]
+script = ExtResource("2_7tx1l")
+id = &"top_hat"
+display_name = "Top Hat"
+description = "Charcoal felt with a raspberry ribbon."
+kind = 1
+cost = 1
+effect = 3
+
+[sub_resource type="Resource" id="Resource_ucuil"]
+script = ExtResource("2_7tx1l")
+id = &"glasses"
+display_name = "Glasses"
+description = "Round teal frames."
+kind = 1
+cost = 1
+effect = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pxgfn"]
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
+bg_color = Color(0.19215687, 0.15686275, 0.19607843, 1)
+corner_radius_top_left = 13
+corner_radius_top_right = 13
+corner_radius_bottom_right = 13
+corner_radius_bottom_left = 13
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ucuil"]
+content_margin_left = 24.0
+content_margin_top = 18.0
+content_margin_right = 24.0
+content_margin_bottom = 18.0
+bg_color = Color(0.23921569, 0.18431373, 0.22745098, 1)
+corner_radius_top_left = 13
+corner_radius_top_right = 13
+corner_radius_bottom_right = 13
+corner_radius_bottom_left = 13
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_store"]
+content_margin_left = 20.0
+content_margin_top = 16.0
+content_margin_right = 20.0
+content_margin_bottom = 15.0
+bg_color = Color(0.30, 0.24, 0.33, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.72, 0.56, 0.57, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_left = 18
+corner_radius_bottom_right = 18
+shadow_color = Color(0.15, 0.09, 0.17, 0.65)
+shadow_size = 18
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_purse"]
+content_margin_left = 11.0
+content_margin_top = 1.0
+content_margin_right = 13.0
+content_margin_bottom = 1.0
+bg_color = Color(0.20, 0.15, 0.22, 1)
+corner_radius_top_left = 11
+corner_radius_top_right = 11
+corner_radius_bottom_left = 11
+corner_radius_bottom_right = 11
+
+[sub_resource type="SystemFont" id="SystemFont_store"]
+font_names = PackedStringArray("Arial Rounded MT Bold", "Arial Rounded MT", "Avenir Next", "DejaVu Sans")
+font_weight = 700
+
+[node name="CatShop" type="Node3D" unique_id=643133786]
+process_mode = 3
+script = ExtResource("1_q72ic")
+offers = Array[ExtResource("2_7tx1l")]([SubResource("Resource_1m4kg"), SubResource("Resource_xlpbw"), SubResource("Resource_lv315"), SubResource("Resource_6tcr1"), SubResource("Resource_er4td"), SubResource("Resource_y7sqy"), SubResource("Resource_eu1tc"), SubResource("Resource_ufych"), SubResource("Resource_36uol"), SubResource("Resource_pxgfn"), SubResource("Resource_ucuil")])
+
+[node name="Merchant" parent="." unique_id=1800736243 instance=ExtResource("3_meshy_waffle")]
+
+[node name="Sign" type="Label3D" parent="." unique_id=1449279020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.37, 0)
+pixel_size = 0.006
+billboard = 1
+modulate = Color(1, 0.88235295, 0.65882355, 1)
+outline_modulate = Color(0.26666668, 0.18431373, 0.21568628, 1)
+text = "waffle"
+font_size = 38
+outline_size = 10
+
+[node name="Interface" type="CanvasLayer" parent="." unique_id=1254738830]
+layer = 4
+
+[node name="Prompt" type="PanelContainer" parent="Interface" unique_id=360750747]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -111.0
+offset_top = -89.0
+offset_right = 111.0
+offset_bottom = -51.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_pxgfn")
+
+[node name="Hint" type="Label" parent="Interface/Prompt" unique_id=1704082161]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9411765, 0.79607844, 1)
+text = "E   Talk to waffle"
+horizontal_alignment = 1
+
+[node name="Overlay" type="Control" parent="Interface" unique_id=1756445945]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Shade" type="ColorRect" parent="Interface/Overlay" unique_id=1044349808]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.11, 0.08, 0.11, 0.58)
+
+[node name="Center" type="CenterContainer" parent="Interface/Overlay" unique_id=591045616]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Panel" type="PanelContainer" parent="Interface/Overlay/Center" unique_id=1327301146]
+custom_minimum_size = Vector2(542, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_store")
+
+[node name="Content" type="VBoxContainer" parent="Interface/Overlay/Center/Panel" unique_id=1105828102]
+layout_mode = 2
+theme_override_constants/separation = 11
+
+[node name="Header" type="HBoxContainer" parent="Interface/Overlay/Center/Panel/Content"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Interface/Overlay/Center/Panel/Content/Header" unique_id=332464620]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = SubResource("SystemFont_store")
+theme_override_font_sizes/font_size = 31
+theme_override_colors/font_color = Color(0.99, 0.77, 0.50, 1)
+text = "waffle"
+
+[node name="PursePanel" type="PanelContainer" parent="Interface/Overlay/Center/Panel/Content/Header"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_purse")
+
+[node name="Purse" type="HBoxContainer" parent="Interface/Overlay/Center/Panel/Content/Header/PursePanel"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Bone" type="TextureRect" parent="Interface/Overlay/Center/Panel/Content/Header/PursePanel/Purse"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Balance" type="Label" parent="Interface/Overlay/Center/Panel/Content/Header/PursePanel/Purse" unique_id=1139016696]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_store")
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(1.0, 0.89, 0.73, 1)
+text = "× 0"
+
+[node name="Catalog" type="TabContainer" parent="Interface/Overlay/Center/Panel/Content" unique_id=1674007207]
+custom_minimum_size = Vector2(0, 291)
+layout_mode = 2
+current_tab = 0
+
+[node name="Upgrades" type="ScrollContainer" parent="Interface/Overlay/Center/Panel/Content/Catalog" unique_id=1873338939]
+visible = false
+layout_mode = 2
+horizontal_scroll_mode = 0
+metadata/_tab_index = 0
+
+[node name="List" type="VBoxContainer" parent="Interface/Overlay/Center/Panel/Content/Catalog/Upgrades" unique_id=62421512]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Appearance" type="ScrollContainer" parent="Interface/Overlay/Center/Panel/Content/Catalog" unique_id=1952417419]
+visible = false
+layout_mode = 2
+horizontal_scroll_mode = 0
+metadata/_tab_index = 1
+
+[node name="List" type="VBoxContainer" parent="Interface/Overlay/Center/Panel/Content/Catalog/Appearance" unique_id=574176356]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Close" type="Button" parent="Interface/Overlay/Center/Panel/Content" unique_id=1643406617]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 32)
+text = "Close"
+
+[node name="Introduction" type="PanelContainer" parent="Interface" unique_id=404585698]
+visible = false
+anchors_preset = -1
+anchor_left = 0.16
+anchor_top = 1.0
+anchor_right = 0.84
+anchor_bottom = 1.0
+offset_top = -181.0
+offset_bottom = -24.0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ucuil")
+
+[node name="Content" type="VBoxContainer" parent="Interface/Introduction" unique_id=1560334233]
+layout_mode = 2
+theme_override_constants/separation = 9
+
+[node name="Speaker" type="Label" parent="Interface/Introduction/Content" unique_id=1213692516]
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+theme_override_colors/font_color = Color(1, 0.88, 0.66, 1)
+text = "waffle"
+
+[node name="Dialogue" type="Label" parent="Interface/Introduction/Content" unique_id=643370723]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(1, 0.95, 0.89, 1)
+autowrap_mode = 3
+
+[node name="Actions" type="HBoxContainer" parent="Interface/Introduction/Content" unique_id=2145057899]
+layout_mode = 2
+
+[node name="Page" type="Label" parent="Interface/Introduction/Content/Actions" unique_id=1209806698]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.87, 0.77, 0.73, 1)
+
+[node name="Advance" type="Button" parent="Interface/Introduction/Content/Actions" unique_id=465394658]
+custom_minimum_size = Vector2(120, 32)
+layout_mode = 2
+text = "Next"

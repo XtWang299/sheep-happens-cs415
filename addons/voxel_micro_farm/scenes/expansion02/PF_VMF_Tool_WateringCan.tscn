@@ -1,0 +1,49 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/8e41369fc149ebf4c87642bf1d7a3381_n5983888346132305542.res" id="1_ofmv6"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/84d7bf69e570b614189fd664f1d141ea_2100000.tres" id="2_0ofk3"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/8e41369fc149ebf4c87642bf1d7a3381_4621319237834877333.res" id="3_uqtd2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6lvlr"]
+size = Vector3(0.67999995, 0.28, 0.56)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_htcyp"]
+size = Vector3(0.16970563, 0.19999999, 0.16970561)
+
+[node name="PF_VMF_Tool_WateringCan" type="Node3D" unique_id=325623356]
+
+[node name="SM_VMF_Tool_WateringCan" type="Node3D" parent="." unique_id=1026730338]
+
+[node name="SM_VMF_Tool_WateringCan" type="Node3D" parent="SM_VMF_Tool_WateringCan" unique_id=1657263119]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Tool_WateringCan_Geo" type="Node3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan" unique_id=328354216]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan_Geo" unique_id=854766834]
+mesh = ExtResource("1_ofmv6")
+surface_material_override/0 = ExtResource("2_0ofk3")
+
+[node name="@StaticBody3D@735" type="StaticBody3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan_Geo" unique_id=1043058382]
+collision_mask = 0
+
+[node name="@CollisionShape3D@734" type="CollisionShape3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan_Geo/@StaticBody3D@735" unique_id=949383675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.040000007, 0, -0.24)
+shape = SubResource("BoxShape3D_6lvlr")
+
+[node name="SM_VMF_Tool_WateringCan_Nozzle" type="Node3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan" unique_id=911410759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38, 0, -0.14)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan_Nozzle" unique_id=1894212420]
+mesh = ExtResource("3_uqtd2")
+surface_material_override/0 = ExtResource("2_0ofk3")
+
+[node name="@StaticBody3D@737" type="StaticBody3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan_Nozzle" unique_id=1188915562]
+collision_mask = 0
+
+[node name="@CollisionShape3D@736" type="CollisionShape3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan_Nozzle/@StaticBody3D@737" unique_id=2074473115]
+shape = SubResource("BoxShape3D_htcyp")
+
+[node name="Socket_Grip_001" type="Node3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan" unique_id=1016594638]
+
+[node name="Socket_Water" type="Node3D" parent="SM_VMF_Tool_WateringCan/SM_VMF_Tool_WateringCan" unique_id=1524921265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39999998, 0, -0.12)

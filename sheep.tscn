@@ -1,0 +1,133 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://sheep.gd" id="1_0sl4e"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_facbu"]
+albedo_color = Color(1, 0.9490196, 0.8235294, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_b1qrp"]
+material = SubResource("StandardMaterial3D_facbu")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_come4"]
+material = SubResource("StandardMaterial3D_facbu")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h8e4i"]
+albedo_color = Color(0.32941177, 0.26666668, 0.28235295, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_4lmeg"]
+material = SubResource("StandardMaterial3D_h8e4i")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_0cp0l"]
+material = SubResource("StandardMaterial3D_facbu")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_d2t1y"]
+material = SubResource("StandardMaterial3D_h8e4i")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gngh3"]
+albedo_color = Color(0.1254902, 0.10980392, 0.13725491, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_0n3wm"]
+material = SubResource("StandardMaterial3D_gngh3")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_qnost"]
+material = SubResource("StandardMaterial3D_h8e4i")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_wnkbs"]
+material = SubResource("StandardMaterial3D_h8e4i")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_f6a44"]
+material = SubResource("StandardMaterial3D_h8e4i")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_0cbny"]
+material = SubResource("StandardMaterial3D_gngh3")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_hrvbo"]
+material = SubResource("StandardMaterial3D_h8e4i")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_uypp3"]
+material = SubResource("StandardMaterial3D_h8e4i")
+radial_segments = 10
+rings = 5
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xqjq8"]
+radius = 0.32
+height = 0.9
+
+[node name="Sheep" type="CharacterBody3D" unique_id=1871648589]
+script = ExtResource("1_0sl4e")
+
+[node name="Model" type="Node3D" parent="." unique_id=924304587]
+
+[node name="Fleece" type="MeshInstance3D" parent="Model" unique_id=1609665636]
+transform = Transform3D(0.87, 0, 0, 0, 0.78, 0, 0, 0, 1.2, 0, 0.62, 0)
+mesh = SubResource("SphereMesh_b1qrp")
+
+[node name="Tail" type="MeshInstance3D" parent="Model" unique_id=604084024]
+transform = Transform3D(0.26, 0, 0, 0, 0.25, 0, 0, 0, 0.32, 0, 0.66, -0.59)
+mesh = SubResource("SphereMesh_come4")
+
+[node name="Face" type="MeshInstance3D" parent="Model" unique_id=315181320]
+transform = Transform3D(0.48, 0, 0, 0, 0.49, 0, 0, 0, 0.49, 0, 0.78, 0.6)
+mesh = SubResource("SphereMesh_4lmeg")
+
+[node name="Forelock" type="MeshInstance3D" parent="Model" unique_id=82551633]
+transform = Transform3D(0.48, 0, 0, 0, 0.25, 0, 0, 0, 0.45, 0, 1, 0.59)
+mesh = SubResource("SphereMesh_0cp0l")
+
+[node name="Ear" type="MeshInstance3D" parent="Model" unique_id=273664028]
+transform = Transform3D(0.30070162, -0.041042414, 0, 0.109446436, 0.112763114, 0, 0, 0, 0.18, -0.26, 0.89, 0.6)
+mesh = SubResource("SphereMesh_d2t1y")
+
+[node name="Eye" type="MeshInstance3D" parent="Model" unique_id=1836656532]
+transform = Transform3D(0.065, 0, 0, 0, 0.075, 0, 0, 0, 0.05, -0.12, 0.84, 0.815)
+mesh = SubResource("SphereMesh_0n3wm")
+
+[node name="Leg" type="MeshInstance3D" parent="Model" unique_id=1574172973]
+transform = Transform3D(0.17, 0, 0, 0, 0.42, 0, 0, 0, 0.17, -0.24, 0.21, -0.32)
+mesh = SubResource("SphereMesh_qnost")
+
+[node name="Leg2" type="MeshInstance3D" parent="Model" unique_id=1922078571]
+transform = Transform3D(0.17, 0, 0, 0, 0.42, 0, 0, 0, 0.17, -0.24, 0.21, 0.32)
+mesh = SubResource("SphereMesh_wnkbs")
+
+[node name="Ear2" type="MeshInstance3D" parent="Model" unique_id=2132078576]
+transform = Transform3D(0.30070162, 0.041042414, 0, -0.109446436, 0.112763114, 0, 0, 0, 0.18, 0.26, 0.89, 0.6)
+mesh = SubResource("SphereMesh_f6a44")
+
+[node name="Eye2" type="MeshInstance3D" parent="Model" unique_id=1884826878]
+transform = Transform3D(0.065, 0, 0, 0, 0.075, 0, 0, 0, 0.05, 0.12, 0.84, 0.815)
+mesh = SubResource("SphereMesh_0cbny")
+
+[node name="Leg3" type="MeshInstance3D" parent="Model" unique_id=701491146]
+transform = Transform3D(0.17, 0, 0, 0, 0.42, 0, 0, 0, 0.17, 0.24, 0.21, -0.32)
+mesh = SubResource("SphereMesh_hrvbo")
+
+[node name="Leg4" type="MeshInstance3D" parent="Model" unique_id=1476431536]
+transform = Transform3D(0.17, 0, 0, 0, 0.42, 0, 0, 0, 0.17, 0.24, 0.21, 0.32)
+mesh = SubResource("SphereMesh_uypp3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=33494957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("CapsuleShape3D_xqjq8")

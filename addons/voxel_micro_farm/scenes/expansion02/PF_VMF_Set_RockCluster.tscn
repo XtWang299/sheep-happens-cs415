@@ -1,0 +1,70 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/76a811b99815433439fe0e602c89f7dc_4536888702456776099.res" id="1_8hl7y"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/1cc434990bb271341a02bc736752c886_2100000.tres" id="2_56c2t"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/76a811b99815433439fe0e602c89f7dc_n3951496165432870868.res" id="3_i24j5"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/76a811b99815433439fe0e602c89f7dc_n3512100274693673950.res" id="4_dpxtc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kmi2a"]
+size = Vector3(0.88, 0.64, 0.88)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l1vyi"]
+size = Vector3(0.56, 0.48, 0.48)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vyhv1"]
+size = Vector3(0.48, 0.32, 0.32)
+
+[node name="PF_VMF_Set_RockCluster" type="Node3D" unique_id=1528324616]
+
+[node name="SM_VMF_Set_RockCluster" type="Node3D" parent="." unique_id=1813464827]
+
+[node name="SM_VMF_Set_RockCluster" type="Node3D" parent="SM_VMF_Set_RockCluster" unique_id=2070263638]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="Cluster_SM_VMF_Nature_Rock_Large" type="Node3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster" unique_id=1209392102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26, 0)
+
+[node name="Cluster_SM_VMF_Nature_Rock_Large_Stone" type="Node3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Large" unique_id=2124402121]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Large/Cluster_SM_VMF_Nature_Rock_Large_Stone" unique_id=1249720764]
+mesh = ExtResource("1_8hl7y")
+surface_material_override/0 = ExtResource("2_56c2t")
+
+[node name="@StaticBody3D@509" type="StaticBody3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Large/Cluster_SM_VMF_Nature_Rock_Large_Stone" unique_id=1830585335]
+collision_mask = 0
+
+[node name="@CollisionShape3D@508" type="CollisionShape3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Large/Cluster_SM_VMF_Nature_Rock_Large_Stone/@StaticBody3D@509" unique_id=68209038]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040000007, 0, 0.44)
+shape = SubResource("BoxShape3D_kmi2a")
+
+[node name="Cluster_SM_VMF_Nature_Rock_Medium" type="Node3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster" unique_id=6161989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42999998, -0.48, 0)
+
+[node name="Cluster_SM_VMF_Nature_Rock_Medium_Stone" type="Node3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Medium" unique_id=607073740]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Medium/Cluster_SM_VMF_Nature_Rock_Medium_Stone" unique_id=1404861187]
+mesh = ExtResource("3_i24j5")
+surface_material_override/0 = ExtResource("2_56c2t")
+
+[node name="@StaticBody3D@511" type="StaticBody3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Medium/Cluster_SM_VMF_Nature_Rock_Medium_Stone" unique_id=1211173514]
+collision_mask = 0
+
+[node name="@CollisionShape3D@510" type="CollisionShape3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Medium/Cluster_SM_VMF_Nature_Rock_Medium_Stone/@StaticBody3D@511" unique_id=1514564427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04, 0, 0.24)
+shape = SubResource("BoxShape3D_l1vyi")
+
+[node name="Cluster_SM_VMF_Nature_Rock_Small" type="Node3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster" unique_id=2001083805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.47, -0.41, 0)
+
+[node name="Cluster_SM_VMF_Nature_Rock_Small_Stone" type="Node3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Small" unique_id=219980419]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Small/Cluster_SM_VMF_Nature_Rock_Small_Stone" unique_id=442755931]
+mesh = ExtResource("4_dpxtc")
+surface_material_override/0 = ExtResource("2_56c2t")
+
+[node name="@StaticBody3D@513" type="StaticBody3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Small/Cluster_SM_VMF_Nature_Rock_Small_Stone" unique_id=1799475566]
+collision_mask = 0
+
+[node name="@CollisionShape3D@512" type="CollisionShape3D" parent="SM_VMF_Set_RockCluster/SM_VMF_Set_RockCluster/Cluster_SM_VMF_Nature_Rock_Small/Cluster_SM_VMF_Nature_Rock_Small_Stone/@StaticBody3D@513" unique_id=375354099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.16)
+shape = SubResource("BoxShape3D_vyhv1")

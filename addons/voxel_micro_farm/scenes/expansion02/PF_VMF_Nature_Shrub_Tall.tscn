@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/b431e0df9c251ef409a9231a31083924_n1878095298824060404.res" id="1_nlee2"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/1cc434990bb271341a02bc736752c886_2100000.tres" id="2_1ux3o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rwmrk"]
+size = Vector3(1.055, 1.015, 1.13)
+
+[node name="PF_VMF_Nature_Shrub_Tall" type="Node3D" unique_id=85953800]
+
+[node name="SM_VMF_Nature_Shrub_Tall" type="Node3D" parent="." unique_id=1673927451]
+
+[node name="SM_VMF_Nature_Shrub_Tall" type="Node3D" parent="SM_VMF_Nature_Shrub_Tall" unique_id=1243631066]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Nature_Shrub_Tall_Foliage" type="Node3D" parent="SM_VMF_Nature_Shrub_Tall/SM_VMF_Nature_Shrub_Tall" unique_id=1745094592]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Nature_Shrub_Tall/SM_VMF_Nature_Shrub_Tall/SM_VMF_Nature_Shrub_Tall_Foliage" unique_id=282578405]
+mesh = ExtResource("1_nlee2")
+surface_material_override/0 = ExtResource("2_1ux3o")
+
+[node name="@StaticBody3D@469" type="StaticBody3D" parent="SM_VMF_Nature_Shrub_Tall/SM_VMF_Nature_Shrub_Tall/SM_VMF_Nature_Shrub_Tall_Foliage" unique_id=890404043]
+collision_mask = 0
+
+[node name="@CollisionShape3D@468" type="CollisionShape3D" parent="SM_VMF_Nature_Shrub_Tall/SM_VMF_Nature_Shrub_Tall/SM_VMF_Nature_Shrub_Tall_Foliage/@StaticBody3D@469" unique_id=1922392806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012499988, -0.022499993, 0.565)
+shape = SubResource("BoxShape3D_rwmrk")

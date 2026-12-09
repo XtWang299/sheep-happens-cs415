@@ -1,0 +1,566 @@
+{
+  "source_commit": "345177a8509d2ccb607aebe94e43a55e57619ee9",
+  "assets": [
+    {
+      "name": "SM_VMF_Building_FarmShed",
+      "sha256": "65c76e51d207dfabe181179d472dd484face4aba8772aeaab4d3806e217c0b87",
+      "triangles": 20880,
+      "batch": "Buildings",
+      "dimensions_cm": [
+        247.64,
+        243.4,
+        296.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Building_ToolShelter",
+      "sha256": "4e844dd32a68528be106d55ccee3231c4317984672e97f3dbdc79b8b0a13082b",
+      "triangles": 5208,
+      "batch": "Buildings",
+      "dimensions_cm": [
+        327.5,
+        244.0,
+        288.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Building_ChickenCoop",
+      "sha256": "4db53dfa7e57bc306a72ada7a9ba9a46ba2d287cb87053559af1ec81a7d968ef",
+      "triangles": 17688,
+      "batch": "Buildings",
+      "dimensions_cm": [
+        195.64,
+        270.7,
+        222.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Pumpkin_Seedling",
+      "sha256": "c66ce58bb44abb0770d4b171bbee31998b214d3e344a9d658676a5becc7eca40",
+      "triangles": 250,
+      "batch": "Crops",
+      "dimensions_cm": [
+        31.8015,
+        13.6672,
+        22.9556
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Pumpkin_Growing",
+      "sha256": "1284443fa77f9fab9da8dd0e59af0adbc7c43690318d733ca8415d22d1f17162",
+      "triangles": 2794,
+      "batch": "Crops",
+      "dimensions_cm": [
+        72.0285,
+        68.2943,
+        41.3409
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Pumpkin_Mature",
+      "sha256": "4164153aebfa7fb5124e33d1ef1c27126ba65b1c9a83d5f490163635fc57e58d",
+      "triangles": 3792,
+      "batch": "Crops",
+      "dimensions_cm": [
+        93.4635,
+        87.5,
+        64.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Pumpkin_Harvest",
+      "sha256": "5cb9d3b9ad9357b8c56cdd6e22521a4771727218a875a0bcf278b3dcc4ea4a58",
+      "triangles": 2076,
+      "batch": "Crops",
+      "dimensions_cm": [
+        56.0,
+        56.0,
+        64.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Wheat_Seedling",
+      "sha256": "9f04450ef9c32075b88f1b3f3edd79bcd7321d1f9a87b0220fc561c70cf6a6d1",
+      "triangles": 140,
+      "batch": "Crops",
+      "dimensions_cm": [
+        18.2057,
+        23.6144,
+        28.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Wheat_Growing",
+      "sha256": "c86aa76b18c5a3da8305c20646c9a005e1b8e74097e9e57fe9fd4ac34f2fa658",
+      "triangles": 956,
+      "batch": "Crops",
+      "dimensions_cm": [
+        55.4002,
+        55.3319,
+        63.7215
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Wheat_Mature",
+      "sha256": "b2e5686c407fa3f9f0fb78a084b9ddf263c36448b4c8605ee30fd25b55a23fa8",
+      "triangles": 956,
+      "batch": "Crops",
+      "dimensions_cm": [
+        55.4002,
+        55.3319,
+        88.2674
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Wheat_Harvest",
+      "sha256": "e536ff771eaf66cecda51f22fdb94739f7f8e153aa76be723ca7a565ebd1450e",
+      "triangles": 1920,
+      "batch": "Crops",
+      "dimensions_cm": [
+        40.3504,
+        39.6051,
+        66.5172
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Potato_Seedling",
+      "sha256": "490e19d66dea3480838e51af01d85c5b3eca404cae63010db1d41779fee9655e",
+      "triangles": 528,
+      "batch": "Crops",
+      "dimensions_cm": [
+        34.0475,
+        23.3899,
+        25.1516
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Potato_Growing",
+      "sha256": "8e1e8555ca0e997afc75aa7baeef995e7b0afa9be6d627dd4aaf4b2d5c7b94a8",
+      "triangles": 1318,
+      "batch": "Crops",
+      "dimensions_cm": [
+        60.1071,
+        57.829,
+        52.1807
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Potato_Mature",
+      "sha256": "809773936d1913c98397d66dd88ab940fbdecfd3164e7fb2f1bf6701946eba2d",
+      "triangles": 3742,
+      "batch": "Crops",
+      "dimensions_cm": [
+        83.7288,
+        72.7869,
+        56.5564
+      ]
+    },
+    {
+      "name": "SM_VMF_Crop_Potato_Harvest",
+      "sha256": "038fd1635c1d78234d22cd3c4886c98feed66811213669c1229f7c2eae79fe0b",
+      "triangles": 1092,
+      "batch": "Crops",
+      "dimensions_cm": [
+        62.3941,
+        50.5185,
+        24.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Item_Potato",
+      "sha256": "81c1a3948cad2bbf733409f6e2d45c81991d9ff89cddf507205ca7371230a0e6",
+      "triangles": 364,
+      "batch": "Crops",
+      "dimensions_cm": [
+        28.0,
+        20.0,
+        24.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Prop_Wheelbarrow",
+      "sha256": "255c3560fef7cf879a0af0e59b80c990d5680283bcacb997834f2a335bed8e80",
+      "triangles": 6612,
+      "batch": "Storage",
+      "dimensions_cm": [
+        108.7466,
+        260.857,
+        103.4202
+      ]
+    },
+    {
+      "name": "SM_VMF_Prop_Sack_Closed",
+      "sha256": "9c835b94ef22fbeba498d059ff157dfcd8dc4aa8097d36c27a86942538289c77",
+      "triangles": 5476,
+      "batch": "Storage",
+      "dimensions_cm": [
+        72.0,
+        64.0,
+        108.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Prop_Sack_Open",
+      "sha256": "36a583782213737b375985e350046537b9dbc3ed2e415a8d11a074ebf807fa93",
+      "triangles": 10612,
+      "batch": "Storage",
+      "dimensions_cm": [
+        80.0,
+        72.0,
+        84.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Prop_VegetableBasket",
+      "sha256": "3584c79b29ad7cf3048f1dc72b0898faf1031dc6c281ad287a37fefaf5a0339c",
+      "triangles": 1504,
+      "batch": "Storage",
+      "dimensions_cm": [
+        94.0,
+        56.0,
+        38.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Set_VegetableBasket_Pumpkins",
+      "sha256": "bfde808f0ee0556a6d00acb885bc09c7d5fc7172c66b0b5f49ddc006565b1b22",
+      "triangles": 5656,
+      "batch": "Storage",
+      "dimensions_cm": [
+        94.0,
+        56.0,
+        53.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Prop_StackableCrate",
+      "sha256": "926e035e3f5528af2f8888d71000bebcae8cc3ea8b25fa298a27b88c91960aea",
+      "triangles": 4160,
+      "batch": "Storage",
+      "dimensions_cm": [
+        65.2,
+        65.2,
+        60.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Prop_StackableCrate_Lid",
+      "sha256": "15411f0559007fc4d082e2db00084c9a32b66798989fa2251f2ae1efd57eaa41",
+      "triangles": 936,
+      "batch": "Storage",
+      "dimensions_cm": [
+        62.0,
+        62.0,
+        6.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Set_CrateStack",
+      "sha256": "f82b943368c3942cd2bd27ae600d2a34b135b2e1c62a7a6897150b038685ace2",
+      "triangles": 15288,
+      "batch": "Storage",
+      "dimensions_cm": [
+        131.2,
+        65.2,
+        132.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Shrub_Low",
+      "sha256": "a0860eb02d0aba9e62e0d25761ec5f5666013858fe6500eca997c07819406009",
+      "triangles": 922,
+      "batch": "Nature",
+      "dimensions_cm": [
+        105.5,
+        101.5,
+        71.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Shrub_Tall",
+      "sha256": "bb0ad21449b1df76e4818359c52cf04a447de9558e3fbcf783367d14e6351014",
+      "triangles": 1090,
+      "batch": "Nature",
+      "dimensions_cm": [
+        105.5,
+        101.5,
+        113.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Flower_Yellow",
+      "sha256": "c76d2e98a6227db7c3129558b96c653e4d12f50032583210bcf813aaf3f67bda",
+      "triangles": 388,
+      "batch": "Nature",
+      "dimensions_cm": [
+        29.0,
+        24.0,
+        72.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Flower_White",
+      "sha256": "20272d2c15375cbb959d0fba95c9e0db30444dfdb45eb56ba99118016413ed89",
+      "triangles": 374,
+      "batch": "Nature",
+      "dimensions_cm": [
+        29.0,
+        21.0,
+        40.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_FlowerPatch_Yellow",
+      "sha256": "f3378a852617c480df31850e996b6c3d8bd0a1b4e0470b3007aaa09b4b644fbf",
+      "triangles": 2018,
+      "batch": "Nature",
+      "dimensions_cm": [
+        76.0,
+        62.0,
+        80.7
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_FlowerPatch_White",
+      "sha256": "b0eb62811b050b1d32ee868d0c60c4940aa8d32cf12e93c58489bd87bb11d86d",
+      "triangles": 2350,
+      "batch": "Nature",
+      "dimensions_cm": [
+        78.0,
+        62.0,
+        40.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Rock_Large",
+      "sha256": "6bb8bdac6966ff5d70d63b22150cb2292bce7c886c360849e3fbe278d37c3a14",
+      "triangles": 528,
+      "batch": "Nature",
+      "dimensions_cm": [
+        88.0,
+        64.0,
+        88.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Rock_Medium",
+      "sha256": "f81fbef71e65c8f4a6800a716b58f5ee33892a6ed89746b170479ae82a5a7d6f",
+      "triangles": 528,
+      "batch": "Nature",
+      "dimensions_cm": [
+        56.0,
+        48.0,
+        48.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Rock_Small",
+      "sha256": "d4f0697697a183a069ba19c3208ca04cab032b80416080f86fce953a987924d5",
+      "triangles": 528,
+      "batch": "Nature",
+      "dimensions_cm": [
+        48.0,
+        32.0,
+        32.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Set_RockCluster",
+      "sha256": "229de844c9191418f490ec3bdbc1c55eb26d9c70b92bf5a66fe0b684d58161ea",
+      "triangles": 1584,
+      "batch": "Nature",
+      "dimensions_cm": [
+        138.0,
+        130.0,
+        88.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_TreeStump",
+      "sha256": "076d283267c30bcf1a5009b2fcf8a2725a0ed2a1d89ae5a372bf434bfd795aea",
+      "triangles": 1110,
+      "batch": "Nature",
+      "dimensions_cm": [
+        114.0,
+        108.0,
+        61.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Tree_Broadleaf",
+      "sha256": "ef003bc5e387e7da9be5862dae854fb4e223cfe6446f5dc23b700ff80482fe50",
+      "triangles": 4562,
+      "batch": "Nature",
+      "dimensions_cm": [
+        252.39,
+        156.68,
+        325.33
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Tree_Tall",
+      "sha256": "a0736f815bbe11a03981f48220940646360e981fc81d8b72a26ee8e0f9e23903",
+      "triangles": 3054,
+      "batch": "Nature",
+      "dimensions_cm": [
+        192.13,
+        120.17,
+        373.14
+      ]
+    },
+    {
+      "name": "SM_VMF_Facility_WaterWell",
+      "sha256": "3e2f4f4dfd5159a5b3d800dbc21088d704e5ea86480b94d9057b83d6b26e30eb",
+      "triangles": 13572,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        202.0,
+        166.0,
+        251.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Facility_CompostBin",
+      "sha256": "640cd7ab8d262dc61445c7040084411d304aec5ea434f3be5e63908e24d28c0b",
+      "triangles": 4058,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        144.0,
+        126.0,
+        99.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Facility_DirectionSign",
+      "sha256": "58c3a4f5a38e7dc6afd2f835ff85f8b87659424e0b8532660242e55d61086e37",
+      "triangles": 1666,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        110.0,
+        60.0,
+        147.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Fence_Low_Straight",
+      "sha256": "09b3a8ed8c0a4e443e3ef9511a2adb41ea023c8251548bb11bf041d5680d86fd",
+      "triangles": 684,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        127.0,
+        32.0,
+        97.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Fence_Low_Corner",
+      "sha256": "e94438096334b14d1981d6618d68bd31300cf82efc4bf465abfe25540cdc2542",
+      "triangles": 990,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        127.0,
+        114.0,
+        97.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Fence_Low_EndPost",
+      "sha256": "e137d3e8bdcc607068056400fbeed7a07d9046ad2ec2ea918a694b4c3189993b",
+      "triangles": 466,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        49.0,
+        32.0,
+        97.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Fence_Picket_Straight",
+      "sha256": "e105d8b45e654d7255efb91e962eaa1074a969288370467c27459b6f6d9d5a12",
+      "triangles": 1422,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        127.0,
+        32.0,
+        109.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Fence_Picket_Corner",
+      "sha256": "c41e8f93de7e4a809f2460ae970b0b41eba917a51787e20623ac9573a0015e84",
+      "triangles": 2466,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        127.0,
+        114.0,
+        109.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Fence_Picket_EndPost",
+      "sha256": "50ea612ab4e627db7cdc3e39621e75d4323603aac6802eceb56424c5d979ba53",
+      "triangles": 422,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        49.0,
+        32.0,
+        109.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Fence_FarmGate",
+      "sha256": "806f8679f4d3e4b3c33fddc0f4400121996a02fea2f83fcd3618288400bc22a6",
+      "triangles": 1772,
+      "batch": "Facilities",
+      "dimensions_cm": [
+        249.0,
+        44.0,
+        117.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Tree",
+      "sha256": "0a1925a926d8f5fb6d40cae4cbb8a562fd22cb2c042dc008597cbd3dfe61ebdd",
+      "triangles": 3348,
+      "batch": "LegacyBase",
+      "dimensions_cm": [
+        128.0,
+        124.0,
+        212.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Nature_Bush",
+      "sha256": "3887e81dfc7da0f7a98a75aa539070fe9c4a33c2677f11eb7706c499ff1cd77c",
+      "triangles": 920,
+      "batch": "LegacyBase",
+      "dimensions_cm": [
+        76.0,
+        56.0,
+        64.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Prop_Barrel",
+      "sha256": "052fd759247b787924f5c14da21569a06b27311a50029fbbf94a9ed505cc8403",
+      "triangles": 2804,
+      "batch": "LegacyProps",
+      "dimensions_cm": [
+        64.7318,
+        64.7318,
+        86.0
+      ]
+    },
+    {
+      "name": "SM_VMF_Prop_Scarecrow",
+      "sha256": "c447387f3ac370bc963b8628cb847c60001101ec3cedcac0bfbfdeacfbe00b67",
+      "triangles": 3392,
+      "batch": "LegacyProps",
+      "dimensions_cm": [
+        132.0,
+        44.0,
+        178.0
+      ]
+    }
+  ]
+}

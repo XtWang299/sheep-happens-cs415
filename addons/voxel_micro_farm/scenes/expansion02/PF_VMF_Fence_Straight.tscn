@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/512d9cd6ec3d6884fbe0ae6b14143d22_8837224116862419004.res" id="1_yj38i"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/84d7bf69e570b614189fd664f1d141ea_2100000.tres" id="2_yhjly"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/512d9cd6ec3d6884fbe0ae6b14143d22_n8610031805970216339.res" id="3_sio64"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_00bhl"]
+size = Vector3(0.99999994, 0.16, 0.74)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tldrh"]
+size = Vector3(0.16, 0.16, 0.74)
+
+[node name="PF_VMF_Fence_Straight" type="Node3D" unique_id=2108413406]
+
+[node name="SM_VMF_Fence_Straight" type="Node3D" parent="." unique_id=1877461955]
+
+[node name="SM_VMF_Fence_Straight" type="Node3D" parent="SM_VMF_Fence_Straight" unique_id=2064174047]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Fence_Straight_Frame" type="Node3D" parent="SM_VMF_Fence_Straight/SM_VMF_Fence_Straight" unique_id=997271999]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Fence_Straight/SM_VMF_Fence_Straight/SM_VMF_Fence_Straight_Frame" unique_id=320935280]
+mesh = ExtResource("1_yj38i")
+surface_material_override/0 = ExtResource("2_yhjly")
+
+[node name="@StaticBody3D@679" type="StaticBody3D" parent="SM_VMF_Fence_Straight/SM_VMF_Fence_Straight/SM_VMF_Fence_Straight_Frame" unique_id=1928189207]
+collision_mask = 0
+
+[node name="@CollisionShape3D@678" type="CollisionShape3D" parent="SM_VMF_Fence_Straight/SM_VMF_Fence_Straight/SM_VMF_Fence_Straight_Frame/@StaticBody3D@679" unique_id=2127636595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0, 0.37)
+shape = SubResource("BoxShape3D_00bhl")
+
+[node name="SM_VMF_Fence_Straight_Post_End_X" type="Node3D" parent="SM_VMF_Fence_Straight/SM_VMF_Fence_Straight" unique_id=32428752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Fence_Straight/SM_VMF_Fence_Straight/SM_VMF_Fence_Straight_Post_End_X" unique_id=872333444]
+mesh = ExtResource("3_sio64")
+surface_material_override/0 = ExtResource("2_yhjly")
+
+[node name="@StaticBody3D@681" type="StaticBody3D" parent="SM_VMF_Fence_Straight/SM_VMF_Fence_Straight/SM_VMF_Fence_Straight_Post_End_X" unique_id=1728095734]
+collision_mask = 0
+
+[node name="@CollisionShape3D@680" type="CollisionShape3D" parent="SM_VMF_Fence_Straight/SM_VMF_Fence_Straight/SM_VMF_Fence_Straight_Post_End_X/@StaticBody3D@681" unique_id=1954786457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.37)
+shape = SubResource("BoxShape3D_tldrh")
+
+[node name="Socket_End" type="Node3D" parent="SM_VMF_Fence_Straight/SM_VMF_Fence_Straight" unique_id=2074053452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)

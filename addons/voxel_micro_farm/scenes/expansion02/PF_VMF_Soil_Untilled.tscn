@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/8aff78b653d81d04697feb27bee99468_6104129971374096097.res" id="1_s7h03"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/84d7bf69e570b614189fd664f1d141ea_2100000.tres" id="2_qkws5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sir1y"]
+size = Vector3(1, 1, 0.24)
+
+[node name="PF_VMF_Soil_Untilled" type="Node3D" unique_id=2069351060]
+
+[node name="SM_VMF_Soil_Untilled" type="Node3D" parent="." unique_id=270567988]
+
+[node name="SM_VMF_Soil_Untilled" type="Node3D" parent="SM_VMF_Soil_Untilled" unique_id=1012057271]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Soil_Untilled_Geo" type="Node3D" parent="SM_VMF_Soil_Untilled/SM_VMF_Soil_Untilled" unique_id=1973229867]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Soil_Untilled/SM_VMF_Soil_Untilled/SM_VMF_Soil_Untilled_Geo" unique_id=226706007]
+mesh = ExtResource("1_s7h03")
+surface_material_override/0 = ExtResource("2_qkws5")
+
+[node name="@StaticBody3D@727" type="StaticBody3D" parent="SM_VMF_Soil_Untilled/SM_VMF_Soil_Untilled/SM_VMF_Soil_Untilled_Geo" unique_id=887449335]
+collision_mask = 0
+
+[node name="@CollisionShape3D@726" type="CollisionShape3D" parent="SM_VMF_Soil_Untilled/SM_VMF_Soil_Untilled/SM_VMF_Soil_Untilled_Geo/@StaticBody3D@727" unique_id=276333744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.12)
+shape = SubResource("BoxShape3D_sir1y")
+
+[node name="Socket_Plant_Surface" type="Node3D" parent="SM_VMF_Soil_Untilled/SM_VMF_Soil_Untilled" unique_id=191039338]

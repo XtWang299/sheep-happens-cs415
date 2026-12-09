@@ -1,0 +1,218 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/3883289f84cc6244c94c7b7d0f756fb3_n8224047856243748542.res" id="1_8yi7m"]
+[ext_resource type="Material" path="res://addons/voxel_micro_farm/materials/expansion02/ac29e89b66ccea54e8c4eeaffe68bc36_2100000.tres" id="2_duigq"]
+[ext_resource type="ArrayMesh" path="res://addons/voxel_micro_farm/meshes/expansion02/3883289f84cc6244c94c7b7d0f756fb3_3388266331023359416.res" id="3_5tmwh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_06ydg"]
+size = Vector3(0.79999995, 0.71999997, 0.84)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qgnql"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wousq"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jaf8a"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_80a50"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hn5hw"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n7p8w"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_alaqa"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2b0nl"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a0x30"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2jrsm"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8k7uo"]
+size = Vector3(0.24639998, 0.176, 0.21119998)
+
+[node name="PF_VMF_Prop_Sack_Open" type="Node3D" unique_id=1688951603]
+
+[node name="SM_VMF_Prop_Sack_Open" type="Node3D" parent="." unique_id=2031431731]
+
+[node name="SM_VMF_Prop_Sack_Open" type="Node3D" parent="SM_VMF_Prop_Sack_Open" unique_id=638612213]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="SM_VMF_Prop_Sack_Open_ClothBody" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open" unique_id=1480793051]
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_ClothBody" unique_id=136605140]
+mesh = ExtResource("1_8yi7m")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@523" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_ClothBody" unique_id=1668959643]
+collision_mask = 0
+
+[node name="@CollisionShape3D@522" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_ClothBody/@StaticBody3D@523" unique_id=535626101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.42)
+shape = SubResource("BoxShape3D_06ydg")
+
+[node name="SM_VMF_Prop_Sack_Open_Socket_Contents" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open" unique_id=614893318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.08)
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_1" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=1780685010]
+transform = Transform3D(0.95533645, 0.29552025, 0, -0.29552025, 0.95533645, 0, 0, 0, 1, -0.096, -0.064, 0)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_1" unique_id=564517147]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@525" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_1" unique_id=1574432354]
+collision_mask = 0
+
+[node name="@CollisionShape3D@524" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_1/@StaticBody3D@525" unique_id=391857503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_qgnql")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_2" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=834506819]
+transform = Transform3D(0.87758255, -0.47942558, 0, 0.47942558, 0.87758255, 0, 0, 0, 1, 0.096, -0.064, 0)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_2" unique_id=313263646]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@527" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_2" unique_id=411028118]
+collision_mask = 0
+
+[node name="@CollisionShape3D@526" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_2/@StaticBody3D@527" unique_id=1401828330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_wousq")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_3" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=831665487]
+transform = Transform3D(0.9800666, -0.1986693, 0, 0.1986693, 0.9800666, 0, 0, 0, 1, 0, 0.088, 0)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_3" unique_id=63545324]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@529" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_3" unique_id=692816856]
+collision_mask = 0
+
+[node name="@CollisionShape3D@528" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_3/@StaticBody3D@529" unique_id=446394002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_jaf8a")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_4" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=1841944424]
+transform = Transform3D(0.9950042, -0.099833414, 0, 0.099833414, 0.9950042, 0, 0, 0, 1, -0.096, -0.064, 0.17)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_4" unique_id=260295419]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@531" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_4" unique_id=910068915]
+collision_mask = 0
+
+[node name="@CollisionShape3D@530" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_4/@StaticBody3D@531" unique_id=777984470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_80a50")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_5" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=1957898583]
+transform = Transform3D(0.9800666, 0.1986693, 0, -0.1986693, 0.9800666, 0, 0, 0, 1, 0.096, -0.064, 0.17)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_5" unique_id=768217934]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@533" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_5" unique_id=51033090]
+collision_mask = 0
+
+[node name="@CollisionShape3D@532" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_5/@StaticBody3D@533" unique_id=1014894005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_hn5hw")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_6" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=2022146689]
+transform = Transform3D(0.92106104, -0.3894183, 0, 0.3894183, 0.92106104, 0, 0, 0, 1, 0, 0.088, 0.17)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_6" unique_id=1328252455]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@535" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_6" unique_id=991672394]
+collision_mask = 0
+
+[node name="@CollisionShape3D@534" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_6/@StaticBody3D@535" unique_id=1482243987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_n7p8w")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_7" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=1157831265]
+transform = Transform3D(0.9950042, 0.099833414, 0, -0.099833414, 0.9950042, 0, 0, 0, 1, -0.096, -0.064, 0.34)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_7" unique_id=334880680]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@537" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_7" unique_id=2126637186]
+collision_mask = 0
+
+[node name="@CollisionShape3D@536" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_7/@StaticBody3D@537" unique_id=74945381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_alaqa")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_8" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=251070129]
+transform = Transform3D(0.9800666, -0.1986693, 0, 0.1986693, 0.9800666, 0, 0, 0, 1, 0.096, -0.064, 0.34)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_8" unique_id=793389788]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@539" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_8" unique_id=2073431129]
+collision_mask = 0
+
+[node name="@CollisionShape3D@538" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_8/@StaticBody3D@539" unique_id=867721580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_2b0nl")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_9" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=1122979951]
+transform = Transform3D(0.95533645, 0.29552025, 0, -0.29552025, 0.95533645, 0, 0, 0, 1, 0, 0.088, 0.34)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_9" unique_id=300084476]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@541" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_9" unique_id=1731398270]
+collision_mask = 0
+
+[node name="@CollisionShape3D@540" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_9/@StaticBody3D@541" unique_id=805383970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_a0x30")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_10" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=77095886]
+transform = Transform3D(0.9800666, 0.1986693, 0, -0.1986693, 0.9800666, 0, 0, 0, 1, -0.096, -0.032, 0.53999996)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_10" unique_id=1308683749]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@543" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_10" unique_id=259840037]
+collision_mask = 0
+
+[node name="@CollisionShape3D@542" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_10/@StaticBody3D@543" unique_id=1380399879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_2jrsm")
+
+[node name="SM_VMF_Prop_Sack_Open_Potato_11" type="Node3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents" unique_id=868547661]
+transform = Transform3D(0.95533645, -0.29552025, 0, 0.29552025, 0.95533645, 0, 0, 0, 1, 0.103999995, 0.064, 0.51)
+
+[node name="Geometry" type="MeshInstance3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_11" unique_id=361751642]
+mesh = ExtResource("3_5tmwh")
+surface_material_override/0 = ExtResource("2_duigq")
+
+[node name="@StaticBody3D@545" type="StaticBody3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_11" unique_id=1746361985]
+collision_mask = 0
+
+[node name="@CollisionShape3D@544" type="CollisionShape3D" parent="SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open/SM_VMF_Prop_Sack_Open_Socket_Contents/SM_VMF_Prop_Sack_Open_Potato_11/@StaticBody3D@545" unique_id=93569692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.10559999)
+shape = SubResource("BoxShape3D_8k7uo")
